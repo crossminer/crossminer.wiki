@@ -1,2 +1,2 @@
-* Running the platform
-* Platform configuration
+* [[Running the platform|Running the platform]]
+* [[Platform configuration|Platform configuration]]
