@@ -2,7 +2,7 @@ This page gives general guidelines for running Ossmeter platform in Eclipse
 
 The screeshot below will be used as a reference : 
 
-<a href="http://ibb.co/ea25Vm"><img src="http://preview.ibb.co/eqT136/Eclipse1.jpg" alt="Eclipse1" border="0" /></a>
+<a href="http://ibb.co/mRUAVm"><img src="http://preview.ibb.co/fty4qm/eclipse_Product.png" alt="eclipse Product" border="0" /></a>
 
 Below are some of the points for running OSSMETER platform with Eclipse (version : Eclipse Java EE IDE for Web developers Luna 2 (4.4.2) )
 
