@@ -15,7 +15,6 @@ Below are some of the points for running OSSMETER platform with Eclipse (version
 
 5) You could also check the general information, if its the same (as in the screenshot below).
 
-<a href="http://ibb.co/kQUPO6"><img src="http://preview.ibb.co/n6ovVm/eclipse_3.jpg" alt="eclipse 3" border="0" /></a>
-
+<a href="http://ibb.co/mk89O6"><img src="http://preview.ibb.co/n2JnAm/Eclipse_Overview.png" alt="Eclipse Overview" border="0" /></a>
 
 
