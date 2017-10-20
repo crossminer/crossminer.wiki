@@ -1,15 +1,15 @@
-This page will give general guidelines for running Ossmeter platform in Eclipse
+This page gives general guidelines for running Ossmeter platform in Eclipse
 
 The screeshot below will be used as a reference : 
 
 <a href="http://ibb.co/ea25Vm"><img src="http://preview.ibb.co/eqT136/Eclipse1.jpg" alt="Eclipse1" border="0" /></a>
 
-Below are the points to remember for running OSSMETER platform with Eclipse (version : Eclipse Java EE IDE for Web developers Luna 2 (4.4.2) )
+Below are some of the points for running OSSMETER platform with Eclipse (version : Eclipse Java EE IDE for Web developers Luna 2 (4.4.2) )
 
-1) We have to compile with Ossmeterfromfeature.product file in org.ossmeter.platform.osgi
-2) In the file we put program arguements such as : -apiServer, -master, -slave. More information on https://github.com/crossminer/crossminer/wiki/Running-the-platform
+1) We compile with `Ossmeterfromfeature.product` file in `org.ossmeter.platform.osgi`
+2) In the file we put program arguements such as : `-apiServer`, `-master`, `-slave`. More information on https://github.com/crossminer/crossminer/wiki/Running-the-platform
 3) We must validate with the button on corner top of your right (highlighted in the picture above). This should add the required packages normally.
-4) If not try to go to Run Configurations -> Plug-ins and click on Add Required Plugins could help.
+4) If the required packages are still missing, go to Run Configurations -> Plug-ins and click on Add Required Plugins could help.
 
 <a href="http://ibb.co/fjC5Vm"><img src="http://preview.ibb.co/gHoeqm/Eclipse2.jpg" alt="Eclipse2" border="0" /></a>
 
