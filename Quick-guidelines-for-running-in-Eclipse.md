@@ -17,4 +17,5 @@ The screeshot below will be used as a reference :
 
 <a href="http://ibb.co/mk89O6"><img src="http://preview.ibb.co/n2JnAm/Eclipse_Overview.png" alt="Eclipse Overview" border="0" /></a>
 
+These were some of the things for running the platform. If there is any issue still, do not hesitate to contact us.
 
