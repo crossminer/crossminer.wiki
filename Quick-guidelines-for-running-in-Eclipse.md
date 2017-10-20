@@ -8,7 +8,7 @@ Below are some of the points for running OSSMETER platform with Eclipse (version
 
 1) We compile with `Ossmeterfromfeature.product` file in `org.ossmeter.platform.osgi`
 2) In the file we put program arguements such as : `-apiServer`, `-master`, `-slave`. More information on https://github.com/crossminer/crossminer/wiki/Running-the-platform
-3) We must validate with the button on corner top of your right (highlighted in the picture above). This should add the required packages normally.
+3) We must validate with the button on corner top right (highlighted in the picture above). This will add the required packages normally.
 4) If the required packages are still missing, go to Run Configurations -> Plug-ins and click on Add Required Plugins could help.
 
 <a href="http://ibb.co/fjC5Vm"><img src="http://preview.ibb.co/gHoeqm/Eclipse2.jpg" alt="Eclipse2" border="0" /></a>
