@@ -1,6 +1,3 @@
-# Guideline Main Heading
-
-
 ## When to use this guideline ? 
 
 ## Context (optional)
@@ -10,7 +7,6 @@
 Screenshot (optional)
 2. Step two
 3. Step three
-
 
 ## Comment
 
