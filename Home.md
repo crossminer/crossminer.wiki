@@ -1,10 +1,10 @@
-## Overview
-
-* [[Running the platform|Running the platform]]
-* [[Platform configuration|Platform configuration]]
-
 ## Developement Guidelines
 * [[Guideline Template|Guideline Main Heading]]
+
+### PLATFORM INSTALLATION
+
+* [[How to run the platform ? |Running the platform]] : 
+* [[How to configure the platform in Eclipse ? |Platform configuration]]
 
 ### PLUGIN INTEGRATION
 Guideline Link| Guideline Summary 
