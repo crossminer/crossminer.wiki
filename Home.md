@@ -4,7 +4,7 @@
 ### PLATFORM INSTALLATION
 
 * [[How to run the platform ? |Running the platform]] : 
-* [[How to configure the platform in Eclipse ? |Platform configuration]]
+* [[How to configure the platform ? |Platform configuration]] : 
 
 ### PLUGIN INTEGRATION
 Guideline Link| Guideline Summary 
