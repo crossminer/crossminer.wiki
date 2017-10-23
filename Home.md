@@ -1,4 +1,4 @@
-## Developement Guidelines
+## DEVELOPMENT GUIDELINES
 ### PLATFORM INSTALLATION
 <table>
 <tr><td>[[How to run the platform ? |Running the platform]]</td><td>description</td></tr>
