@@ -4,6 +4,8 @@ This is a quick start guide to get the OSSMETER platform running from source.
 
 Although these instructions may apply to other versions of Eclipse, they were tested under Eclipse Neon.3 with plug-in development support (Eclipse IDE for RCP Developers package).
 
+A step-by-step video guide is also available at [https://youtu.be/3Ry4KKfNdYg](https://youtu.be/3Ry4KKfNdYg)
+
 ## Start MongoDB
 You can download MongoDB from the [MongoDb website](http://www.mongodb.org/downloads).
 
