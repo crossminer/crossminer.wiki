@@ -7,11 +7,18 @@
 
 ### PLUGIN INTEGRATION
 
+<table>
+<tr><td>[[How to name CORSSMINER REST services? |Naming CORSSMINER REST Services]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to implement Restlet services ? |Restlet Service Implementation]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to consume REST services ? |Restlet Service Implementation]]</td><td>Overview to be Provided</td></tr>
+</table>
+
 ### REST API
 
 <table>
-<tr><td>[[How to name CORSSMINER REST services? |Naming CORSSMINER REST Services]]</td><td>to do</td></tr>
-<tr><td>[[How to implement Restlet services ? |Restlet Service Implementation]]</td><td> </td></tr>
+<tr><td>[[How to name CORSSMINER REST services? |Naming CORSSMINER REST Services]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to implement Restlet services ? |Implementing Restlet Service]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to consume REST services ? |Consuming REST Services]]</td><td>Overview to be Provided</td></tr>
 </table>
 
 ### DATA ACCESS
