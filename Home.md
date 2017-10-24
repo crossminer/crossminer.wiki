@@ -9,6 +9,11 @@
 
 ### REST API
 
+<table>
+<tr><td>[[How to name CORSSMINER REST services? |Naming CORSSMINER REST Services]]</td><td>to do</td></tr>
+<tr><td>[[How to implement Restlet services ? |Restlet Service Implementation]]</td><td> </td></tr>
+</table>
+
 ### DATA ACCESS
 
 ### TEMPLATE
