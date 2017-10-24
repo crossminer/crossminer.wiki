@@ -6,10 +6,11 @@
 <tr><td> [[How to configure the platform ? |Platform configuration]]</td><td>Quick start guide to present how to configure the platform using a configuration file. </td></tr>
 </table>
 
-### PLUGIN INTEGRATION
+### SERVICE INTEGRATION
 
 <table>
-<tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | Component Integration]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[Which technology to choose for adding a new service in CROSSMINER ?| Component's Technology]]</td><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
+<tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | OSGI Component Integration]]</td><td>Overview to be Provided</td></tr>
 <tr><td>[[How to communicate between OSGI plugin using JMS ? |OSGI Plugin Communication]]</td><td>Overview to be Provided</td></tr>
 </table>
 
