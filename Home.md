@@ -9,7 +9,7 @@
 ### PLUGIN INTEGRATION
 
 <table>
-<tr><td>[[How to integrate OSGI service component in CROSSMINER Architecture? | Component Integration]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | Component Integration]]</td><td>Overview to be Provided</td></tr>
 <tr><td>[[How to communicate between OSGI plugin using JMS ? |OSGI Plugin Communication]]</td><td>Overview to be Provided</td></tr>
 </table>
 
