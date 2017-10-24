@@ -50,7 +50,7 @@
 ### DATA ACCESS
 
 <table>
-<tr><td>[[How to access to MongoDB database uning PONGO ? |MongoDB Access]]</td></tr>
+<tr><td>[[How to access to MongoDB database using PONGO ? |MongoDB Access]]</td></tr>
 <tr><td>Overview to be Provided</td></tr>
 </table>
 <table>
