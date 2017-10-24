@@ -1,5 +1,6 @@
 ## DEVELOPMENT GUIDELINES
 ### PLATFORM INSTALLATION
+
 <table>
 <tr><td>[[How to run the platform ? |Running the platform]]</td><td>Quick start guide to get the CROSSMINER platform running from source on an Eclipse developement environment.</td></tr>
 <tr><td> [[How to configure the platform ? |Platform configuration]]</td><td>Quick start guide to configure the platform using a configuration file. </td></tr>
@@ -8,9 +9,8 @@
 ### PLUGIN INTEGRATION
 
 <table>
-<tr><td>[[How to name CORSSMINER REST services? |Naming CORSSMINER REST Services]]</td><td>Overview to be Provided</td></tr>
-<tr><td>[[How to implement Restlet services ? |Restlet Service Implementation]]</td><td>Overview to be Provided</td></tr>
-<tr><td>[[How to consume REST services ? |Restlet Service Implementation]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to integrate OSGI service component in CROSSMINER Architecture? | Component Integration]]</td><td>Overview to be Provided</td></tr>
+<tr><td>[[How to communicate between OSGI plugin using JMS ? |OSGI Plugin Communication]]</td><td>Overview to be Provided</td></tr>
 </table>
 
 ### REST API
