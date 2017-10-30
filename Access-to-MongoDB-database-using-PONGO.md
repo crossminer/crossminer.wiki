@@ -35,6 +35,8 @@ class DependentMetricProviderUI {
 
 <a href="http://ibb.co/kEi236"><img src="http://preview.ibb.co/ccjWwR/Pongo_dependency_addition.png" alt="Pongo dependency addition" border="0" /></a>
 
+To do that, as highlighted above, we go through the plugin.xml to add dependencies.
+
 5. The classes could be imported in our work classes.
 
 <a href="http://ibb.co/nkDKi6"><img src="http://preview.ibb.co/hs1iAm/Pong_import_pacakage.png" alt="Pong import pacakage" border="0" /></a>
