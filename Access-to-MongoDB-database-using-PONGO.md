@@ -34,7 +34,7 @@ The above model has the main Node MetricProvider which has list of Metrics Metri
 3. The pongo java files can be generated using command `java -jar pongo.jar metricdepend.emf`
 
 
-4. Now we have the model with the generated Java classes, that could be added in the plugin dependency xml file in the module where we have to use this data model.
+4. Now we have the model with the generated Java classes, that could be added in the plugin dependency xml file of the module, where we have to use this data model.
 
 <a href="http://ibb.co/kEi236"><img src="http://preview.ibb.co/ccjWwR/Pongo_dependency_addition.png" alt="Pongo dependency addition" border="0" /></a>
 
