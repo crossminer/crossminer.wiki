@@ -8,25 +8,25 @@ These guidelines are to be used to describe access to MongoDB database. In Cross
 package org.crossminer.metricdepend.model;
 
 @db
-class MetricProviderUI {
-        val MetricProviderDescUI[] Metricproviders;
+class MetricProvider {
+        val MetricProviderDesc[] Metricproviders;
 
 }
 
-class MetricProviderDescUI {
+class MetricProviderDesc {
         attr String name;
         attr String description;
-        val DependentMetricProviderUI[] Dependentmetricproviders;
+        val DependentMetricProvider[] Dependentmetricproviders;
         attr String type;
 }
 
-class DependentMetricProviderUI {
+class DependentMetricProvider {
 	@searchable
 	attr String metricprovidername;
 }
 
 ```
-
+The above model has the main Node MetricProvider which has list of Metrics MetricProviderDesc which has attributes  description, name and list of dependent metricproviders.
 
 2. Once we have a model, we generate the Java classes using the Pongo jar files which can be downloaded from the Pongo github repository here [Pongo Download](https://github.com/kolovos/pongo/wiki/How-to-Use)
 
@@ -53,20 +53,20 @@ To do that, as highlighted above, we go through the plugin.xml to add dependenci
 
 7. We drop the database in the beginning to be sure to have a fresh database.
 
-`mongo.dropDatabase("metricproviderUI");`
+`mongo.dropDatabase("metricprovider");`
 
 
 8. We can now create the instance of the classes from database classes.
 
-`MetricProviderUI metricproviderUI = new MetricProviderUI(mongo.getDB("metricproviderUI")); `
+`MetricProvider metricprovider = new MetricProvider(mongo.getDB("metricprovider")); `
 
 
 9. Now we have the instances where we can use API calls from the java file with getters and setters, basically defined in the java database classes. A small example here :
 
 ```
-MetricProviderDescUI metricproviderdescUI = new MetricProviderDescUI();
-metricproviderdescUI.setName("MetricNameTEST");
-metricproviderdescUI.setDescription("MetricDescriptionTEST");
+MetricProviderDesc metricproviderdesc = new MetricProviderDesc();
+metricproviderdesc.setName("MetricNameTEST");
+metricproviderdesc.setDescription("MetricDescriptionTEST");
 ```
 
 As we see in the above code snippet, we could set and get the field values from the database with the API from the java classes.
@@ -74,7 +74,7 @@ As we see in the above code snippet, we could set and get the field values from 
 10. At the end we sync the underlying database.
 
 ```
-metricproviderUI.sync(true);
+metricprovider.sync(true);
 ```
  
 
