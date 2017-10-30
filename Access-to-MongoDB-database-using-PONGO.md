@@ -1,0 +1,70 @@
+## When to use this guideline ? 
+These guidelines are to be used to describe access to MongoDB database. In Crossminer platform we go through PONGO, a template based Java POJO generator. With Pongo we can define the data model which generates strongly-typed Java classes. In the guidelines we will go through the necessary steps to utilize these java classes in the crossminer modules.
+
+## Point by point guidelines
+1. We will take a small example of Pongo Model "Metricdepend" to walkover through these guidelines. This sample model is the abstract database to handle the Metric dependencies. The small model is as shown below :
+
+```
+package org.crossminer.metricdepend.model;
+
+@db
+class MetricProviderUI {
+        val MetricProviderDescUI[] Metricproviders;
+
+}
+
+class MetricProviderDescUI {
+        attr String name;
+        attr String description;
+        val DependentMetricProviderUI[] Dependentmetricproviders;
+        attr String type;
+}
+
+class DependentMetricProviderUI {
+	@searchable
+	attr String metricprovidername;
+}
+
+```
+
+2. Once we have a model, we generate the Java classes using the Pongo jar files which can be downloaded from the Pongo github repository here [Pongo Download](https://github.com/kolovos/pongo/wiki/How-to-Use)
+
+3. The pongo java files can be generated using command `java -jar pongo.jar metricdepend.emf`
+
+4. Now we have the model with the generated Java classes, that could be added in the plugin dependency xml file in the module where we have to use this data model.
+
+<a href="http://ibb.co/kEi236"><img src="http://preview.ibb.co/ccjWwR/Pongo_dependency_addition.png" alt="Pongo dependency addition" border="0" /></a>
+
+5. The classes could be imported in our work classes.
+<a href="http://ibb.co/nkDKi6"><img src="http://preview.ibb.co/hs1iAm/Pong_import_pacakage.png" alt="Pong import pacakage" border="0" /></a>
+
+6. To start with, create the mongo instance 
+
+`Mongo mongo = new Mongo();`
+
+7. We drop the database in the beginning to be sure to have a fresh database.
+
+`mongo.dropDatabase("metricproviderUI");`
+
+8. We can now create the instance of the classes from database classes.
+
+`MetricProviderUI metricproviderUI = new MetricProviderUI(mongo.getDB("metricproviderUI")); `
+
+9. Now we have the instances where we can use API calls from the java file with getters and setters, basically defined in the java database classes. A small example here :
+
+```
+MetricProviderDescUI metricproviderdescUI = new MetricProviderDescUI();
+metricproviderdescUI.setName(mp.getIdentifier());
+metricproviderdescUI.setDescription(mp.getSummaryInformation());
+metricproviderdescUI.setType(type);
+```
+
+
+10. At the end we sync the underlying database.
+
+```
+metricproviderUI.sync(true);
+```
+ 
+
+## Comment
