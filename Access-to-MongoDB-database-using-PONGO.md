@@ -79,4 +79,4 @@ metricprovider.sync(true);
  
 
 ## Comment
-This wiki has dealt with the access of MongoDB database using PONGO. To continue learning how to modify and make a new model we have anoother page here ... . 
+This wiki has dealt with the access of MongoDB database using PONGO. To continue learning how to modify and make a new model with Pongo, we have another page here ... . 
