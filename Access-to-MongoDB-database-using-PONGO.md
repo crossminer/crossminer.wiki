@@ -1,4 +1,4 @@
-## When to use this guideline ? 
+## When to use ?
 These guidelines are to be used to describe access to MongoDB database. In Crossminer platform we go through PONGO, a template based Java POJO generator. With Pongo we can define the data model which generates strongly-typed Java classes. In the guidelines we will go through the necessary steps to utilize these java classes in the crossminer modules.
 
 ## Point by point guidelines
