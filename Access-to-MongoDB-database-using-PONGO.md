@@ -63,6 +63,14 @@ To do that, as highlighted above, we go through the plugin.xml to add dependenci
 
 #### Initialization with OSGI
 
+1. Create the Mongo instance.
+
+`mongo = Configuration.getInstance().getMongoConnection();`
+
+2. To associate with Platform.
+
+`platform = new Platform(mongo); `
+
 ### Database Operation
 
 #### CREATE
