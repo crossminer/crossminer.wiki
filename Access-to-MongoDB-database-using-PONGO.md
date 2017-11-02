@@ -77,9 +77,9 @@ We create the instance of the database in the following way.
 
 After doing write/update data operations in the database, we do :
 
-```
+`
 metricprovider.sync(true);
-```
+`
 
 #### WRITE
 Now we have the instances where we can use API calls from the java file with getters and setters, basically defined in the java database classes. A small example here :
