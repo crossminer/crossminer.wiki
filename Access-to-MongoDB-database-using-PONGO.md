@@ -52,31 +52,34 @@ To do that, as highlighted above, we go through the plugin.xml to add dependenci
 ### Database Initialization
 
 #### Initialization without OSGI
-1. To start with, create the mongo instance 
+This is for the applications not integrated in the Crossminer platform.
+We add the Mongo Jars to fullfil the dependencies and create an instance of Mongo. 
 
 `Mongo mongo = new Mongo();`
 
 
-2. We drop the database in the beginning to be sure to have a fresh database.
-
-`mongo.dropDatabase("metricprovider");`
-
 #### Initialization with OSGI
-
-1. Create the Mongo instance.
+For the module integrated in the platform, we create the Mongo instance with class Configuration.
 
 `mongo = Configuration.getInstance().getMongoConnection();`
 
-2. To associate with Platform.
+In Ossmeter platform, we could associate Mongo instance with the Platform instance as
 
 `platform = new Platform(mongo); `
 
 ### Database Operation
+We explain here the database operations create, read, write/update.
 
 #### CREATE
-We create the instance of the classes from the database classes.
+We create the instance of the database in the following way.
 
 `MetricProvider metricprovider = new MetricProvider(mongo.getDB("metricprovider")); `
+
+After doing write/update data operations in the database, we do :
+
+```
+metricprovider.sync(true);
+```
 
 #### WRITE
 Now we have the instances where we can use API calls from the java file with getters and setters, basically defined in the java database classes. A small example here :
@@ -87,17 +90,21 @@ metricproviderdesc.setName("MetricNameTEST");
 metricproviderdesc.setDescription("MetricDescriptionTEST");
 ```
 #### READ
-We read the values using getters from the classes generated.
+
+##### CASE 1
+We read the values using getters from the classes generated. This is possible only when we have the Pongo generated Java Class instance. 
 
 `String desc = metricproviderdesc.getDescription();`
 
-#### UPDATE
- 
-At the end we sync the underlying database.
+##### CASE 2
+To read the values when we do not have the instances of 'generated Pongo Java classes' in the working class, we will have to access through the MongoDB `findone` query.
 
-```
-metricprovider.sync(true);
-```
+`DBObject p = projectRepo.getProjects().getDbCollection().findOne(query, ex);`
+
+Above API call is an example taken from `org.ossmeter.platform.client.api/ProjectResource.java` to do a read for a particular document without having the instance of the class.
+
+ 
+
 
 ## Comment
 This wiki has dealt with the access of MongoDB database using PONGO. To continue learning how to modify and make a new model with Pongo, we have another page here ... . 
