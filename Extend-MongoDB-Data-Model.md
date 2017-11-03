@@ -14,8 +14,84 @@ We will propose here two ways of doing new model.
 ### CASE 1 : With the existing model
 The first way would be to make changes directly in the existing model. This option is to be used carefully as it may affect the rest of the platform modules. Therefore, it must be well checked, such that the rest of the part of the platform remains the same.
 
+A part of repository model from `org.ossmeter.repository.model/ossmeter.emf` is here 
+
+```
+@db
+class ProjectRepository extends NamedElement {
+  val Project[*] projects;
+  val Role[*] roles;
+  .
+  .
+  .
+  val ProjectError[*] errors;
+}
+
+@customize
+class ProjectError {
+	attr Date date;
+        .
+        .
+        .
+	attr String stackTrace;
+}
+...
+```
+
+If we would like to add one more attribute to element `ProjectError`, we could add one of the attribute in this model, for example :
+
+```diff
+@db
+class ProjectRepository extends NamedElement {
+  val Project[*] projects;
+  val Role[*] roles;
+  .
+  .
+  .
+  val ProjectError[*] errors;
+}
+
+@customize
+class ProjectError {
+	attr Date date;
+        .
+        .
+        .
+	attr String stackTrace;
+
++       attr String TestAttribute;
+}
+...
+```
+
+ 
 ### CASE 2 : A separate model
-The second is to evolve the data model by building a new model/ database/ collection in the mongodb. This pongo model will be completely separate from the existing model and thus avoids any issue of breaking the rest of the model.
+The second way is to evolve the data model by building a new model/ database/ collection in Mongodb. This pongo model is separate from the existing model with separate database and thus avoids issues of breaking the existing model.
+
+Here we show a small example: Lets take a case, where we would like to add a new model that handles list  of metrics with their dependencies.
+
+```
+package org.crossminer.metricdepend.model;
+
+@db
+class MetricProvider {
+        val MetricProviderDesc[] Metricproviders;
+
+}
+
+class MetricProviderDesc {
+        attr String name;
+        attr String description;
+        val DependentMetricProvider[] Dependentmetricproviders;
+        attr String type;
+}
+
+class DependentMetricProvider {
+	@searchable
+	attr String metricprovidername;
+}
+```
+Once we have the model, we can generate the Java classes from the jars here [5 mins tutorial](https://github.com/kolovos/pongo/wiki/5-Minute-Tutorial).
 
 ## Comment
 Here we learnt ways to modify model in the Crossminer platform. We could also know more about the access of data with the Pongo APIs here ... .
