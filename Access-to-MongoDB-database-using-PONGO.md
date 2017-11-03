@@ -34,18 +34,14 @@ Once we have a model, we generate the Java classes using the Pongo jar files whi
 
 ### Add dependencies
 
-1. We make sure the mongo jar files are added with Pongo.
-
-<a href="http://imgbb.com/"><img src="http://image.ibb.co/kqmriG/MongoJAr.png" alt="MongoJAr" border="0" /></a>
-
-2. Now we have the model with the generated Java classes, that could be added in the plugin dependency xml file of the module, where we have to use this data model.
+1. Generated Java classes from Pongo could be added in the plugin dependency xml file of the module, where we have to use this data model.
 
 <a href="http://ibb.co/kEi236"><img src="http://preview.ibb.co/ccjWwR/Pongo_dependency_addition.png" alt="Pongo dependency addition" border="0" /></a>
 
 To do that, as highlighted above, we go through the plugin.xml to add dependencies.
 
 
-3. The classes could be imported in our work classes.
+2. The classes could be imported in our work classes.
 
 <a href="http://ibb.co/nkDKi6"><img src="http://preview.ibb.co/hs1iAm/Pong_import_pacakage.png" alt="Pong import pacakage" border="0" /></a>
 
@@ -53,6 +49,9 @@ To do that, as highlighted above, we go through the plugin.xml to add dependenci
 
 #### Initialization without OSGI
 This is for the applications not integrated in the Crossminer platform.
+
+<a href="http://imgbb.com/"><img src="http://image.ibb.co/kqmriG/MongoJAr.png" alt="MongoJAr" border="0" /></a>
+
 We add the Mongo Jars to fullfil the dependencies and create an instance of Mongo. 
 
 `Mongo mongo = new Mongo();`
@@ -74,6 +73,8 @@ We explain here the database operations create, read, write/update.
 We create the instance of the database in the following way.
 
 `MetricProvider metricprovider = new MetricProvider(mongo.getDB("metricprovider")); `
+
+Where `metricprovider` is the database and `mongo` is the instance of the mongodb.
 
 After doing write/update data operations in the database, we do :
 
