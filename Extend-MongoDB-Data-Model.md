@@ -68,7 +68,7 @@ class ProjectError {
 ### CASE 2 : A separate model
 The second way is to evolve the data model by building a new model/ database/ collection in Mongodb. This pongo model is separate from the existing model with separate database and thus avoids issues of breaking the existing model.
 
-Here we show a small example: Lets take a case, where we would like to add a new model that handles list  of metrics with their dependencies.
+Here we show a small example: Lets take a case, where we would like to add a new model that handles the list  of metrics with their dependencies.
 
 ```
 package org.crossminer.metricdepend.model;
