@@ -50,7 +50,7 @@
 ### DATA ACCESS
 
 <table>
-<tr><td>[[How to access to MongoDB database using PONGO ? |Access to MongoDB database using PONGO]]</td></tr>
+<tr><td>[[How to access MongoDB database using PONGO ? |Access to MongoDB database using PONGO]]</td></tr>
 <tr><td>Guidelines to describe the access to MongoDB database with the Java POJO generator PONGO. </td></tr>
 </table>
 <table>
