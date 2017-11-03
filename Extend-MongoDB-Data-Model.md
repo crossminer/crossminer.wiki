@@ -3,7 +3,7 @@
 In this guideline, we describe ways to extend the mongodb data model with the existing architecture of Crossminer. These guidelines are needed to keep order in the crossminer platform during the evolution, such as adding a new collection/database in the MongoDB.
 
 
-## Context (optional)
+## Context 
 The current mongodb data model has several elements which are structured together with Pongo Model. In order to have the data model evolve without affecting the existing platform, we will have to go through certain guidelines. These guidelines must be looked and followed at the time of development.
 
 The current data model exists in `org.ossmeter.repository.model`. We expect any change here, if done, should not affect the rest of the modules. In general the safest way would be to create another database collections, separated from the existing model.
