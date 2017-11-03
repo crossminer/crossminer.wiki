@@ -108,4 +108,4 @@ Above API call is an example taken from `org.ossmeter.platform.client.api/Projec
 
 
 ## Comment
-This wiki has dealt with the access of MongoDB database using PONGO. To continue learning how to modify and make a new model with Pongo, we have another page here ... . 
+This wiki has dealt with the access of MongoDB database using PONGO. To continue learning how to modify and make a new model with Pongo, we have another page here [link](https://github.com/crossminer/crossminer/wiki/Extend-MongoDB-Data-Model) . 
