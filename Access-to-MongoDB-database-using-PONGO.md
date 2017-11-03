@@ -38,7 +38,7 @@ Once we have a model, we generate the Java classes using the Pongo jar files whi
 
 <a href="http://ibb.co/kEi236"><img src="http://preview.ibb.co/ccjWwR/Pongo_dependency_addition.png" alt="Pongo dependency addition" border="0" /></a>
 
-To do that, as highlighted above, we go through the `plugin.xml` to add dependencies. We add them in the required plugins in the dependency.
+To do that, as highlighted above, we go through the `plugin.xml` to add dependencies. We add them in the required plugins in the dependencies.
 
 
 2. The classes could be imported in our work classes.
