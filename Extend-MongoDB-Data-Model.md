@@ -38,7 +38,7 @@ class ProjectError {
 ...
 ```
 
-If we would like to add one more attribute to element `ProjectError`, we could add one of the attribute in this model, for example :
+If we would like to add one more attribute to the element `ProjectError`, we could add one of the attribute in this model, for example :
 
 ```diff
 @db
