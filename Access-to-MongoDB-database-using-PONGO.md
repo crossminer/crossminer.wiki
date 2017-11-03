@@ -1,5 +1,5 @@
 ## When to use ?
-In Crossminer platform we go through PONGO, a template based Java POJO generator to access MongoDB database. With Pongo we can define the data model which generates strongly-typed Java classes. In the following guideline, we will go through the necessary steps to utilize these java classes in the crossminer modules.
+In Crossminer platform we go through **PONGO**, a template based _Java POJO generator_ to access **MongoDB** database. With Pongo we can define the data model which generates strongly-typed Java classes. In the following guideline, we will go through the necessary steps to utilize these java classes in the crossminer modules.
 
 ## Context
 We will take a small example of Pongo Model "**Metricdepend**" to use in the guidelines below. The sample model is the abstract database model to handle the Metric dependencies. To learn about developing a model, we can go through the quick tutorial here [5 mins tutorial](https://github.com/kolovos/pongo/wiki/5-Minute-Tutorial). The small **Metricdepend** model is as shown below :
