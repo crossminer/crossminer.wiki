@@ -40,11 +40,11 @@
 
 <table>
 <tr><td>[[How to implement Restlet services ? |Implementing Restlet Service]]</td></tr>
-<tr><td>Overview to be Provided</td></tr>
+<tr><td>General guidelines for implementing RESTLET services </td></tr>
 </table>
 <table>
 <tr><td>[[How to consume REST services ? |Consuming REST Services]]</td></tr>
-<tr><td>Overview to be Provided</td></tr>
+<tr><td>General guidelines for consuming REST services. </td></tr>
 </table>
 
 ### DATA ACCESS
