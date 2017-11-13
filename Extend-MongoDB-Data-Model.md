@@ -94,7 +94,7 @@ class DependentMetricProvider {
 Once we have the model, we can generate the Java classes from the jars here [5 mins tutorial](https://github.com/kolovos/pongo/wiki/5-Minute-Tutorial).
 
 ## Comment
-Here we learnt ways to modify model in the Crossminer platform. To know more about the access of data with the Pongo APIs here [link](https://github.com/crossminer/crossminer/wiki/Access-to-MongoDB-database-using-PONGO) .
+Here we learnt ways to modify model in the Crossminer platform. To know more about the access of data with the Pongo APIs [link here](https://github.com/crossminer/crossminer/wiki/Access-to-MongoDB-database-using-PONGO) .
 
 
  
