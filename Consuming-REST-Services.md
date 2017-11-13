@@ -2,7 +2,7 @@
 This guideline describes general way of consuming REST services of CROSSMINER. Its basically for the use of CROSSMINER rest APIs in other tools/applications. 
 
 ## Context
-Crossminer has REST APIs implemented through restlet framework as inherited from the OSSMETER platform. The REST APIs response is in JSON format. 
+Crossminer has REST APIs implemented through restlet framework as inherited from the OSSMETER platform. The REST APIs response is in **JSON format**. 
 
 ## Steps
 1. The first step would be the type of HTTP method. `GET` method to retreive the data could be used. The data retreived will be in JSON format. A small example in the play application of OSSMETER platform explained here :
