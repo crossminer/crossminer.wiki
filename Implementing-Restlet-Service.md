@@ -45,7 +45,7 @@ Parameters to routes can be added with curly brackets `{}`.
 
 Therefore, in order to have new routes, firstly they should be attached in the `APIApplication.java` file with current platform implementation.
 
-2. The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending `AbstractApiResource` which forces implementation of the abstract function `doRepresent()`. The `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
+2. The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending abstract class `AbstractApiResource` which forces implementation of the abstract function `doRepresent()`in the service. The abstract class `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
 
 `public class RawMetricListResource extends AbstractApiResource `
 
