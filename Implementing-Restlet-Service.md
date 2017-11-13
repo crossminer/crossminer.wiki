@@ -51,7 +51,7 @@ Therefore, in order to have new routes, firstly they should be attached in the `
 
 In similar way, to have a new service implemented, it should have its class implemented extending from the `AbstractApiResource` class.
 
-3. In the `RawMetricListResource.class ` we implemented function `doRepresent()` which is processing a Json response and returning it as type `Representation`.
+3. In the `RawMetricListResource.class ` we implemented function `doRepresent()` which is processing a Json response and returning it as a type `Representation`.
 
 ```
 package org.ossmeter.platform.client.api;
