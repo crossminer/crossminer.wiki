@@ -28,6 +28,7 @@ public class ApiApplication extends Application {
                 .
                 .
 		.
+                router.attach("/projects/p/{projectid}", ProjectResource.class);
 		router.attach("/raw/metrics", RawMetricListResource.class);
 		.
                 .
@@ -39,6 +40,8 @@ public class ApiApplication extends Application {
 `router.attach("/raw/metrics", RawMetricListResource.class);`
 
 Basically means, route path : `/raw/metrics`. The class where the service to be implemented for this path :  `RawMetricListResource.class`.
+
+Parameters to routes can be added with curly brackets `{}`.
 
 Therefore, in order to have new routes, they should be attached in the `APIApplication.java` file with current platform implementation.
 
@@ -75,4 +78,4 @@ public class RawMetricListResource extends AbstractApiResource {
 Therefore, for new service implementation with database queries and json processing for REST API answer, has to be implemented in the `doRepresent()` function. 
 
 ## Comment
-
+The RESTLET framework is integrated in the Osgi framework of OSSMETER platform as a plugin. The Restlet framework has its own inbuilt server running which has defined port in the `Activator `file.
