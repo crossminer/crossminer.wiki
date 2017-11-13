@@ -1,5 +1,5 @@
 ## When to use this guideline ? 
-This guideline to be used for creating a new REST service with the RESTLET framework in the CROSSMINER platform inherited from OSSMETER platform.
+This guideline is for creating a new REST service with the RESTLET framework in the CROSSMINER platform inherited from OSSMETER platform.
 
 ## Context 
 Crossminer project manages REST services with the RESTLET framework. Choice of Restlet framework for REST services has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform as a module `org.ossmeter.platform.client.api` in the Osgi framework.  As the Crossminer project grows, with the help of this guideline we can develop new REST services. 
@@ -38,9 +38,9 @@ public class ApiApplication extends Application {
   
 `router.attach("/raw/metrics", RawMetricListResource.class);`
 
-Basically means, route path `/raw/metrics`. The class where the service to be implemented for this path is `RawMetricListResource.class`.
+Basically means, route path : `/raw/metrics`. The class where the service to be implemented for this path :  `RawMetricListResource.class`.
 
-Therefore, in order to have new routes, they should be attached in this file.
+Therefore, in order to have new routes, they should be attached in the `APIApplication.java` file with current platform implementation.
 
 2. The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending `AbstractApiResource` which forces implementation of the abstract function `doRepresent`. The `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
 
@@ -48,7 +48,7 @@ Therefore, in order to have new routes, they should be attached in this file.
 
 In similar way, to have a new service implemented, it should have its class implemented extending from the `AbstractApiResource` class.
 
-3. In the `RawMetricListResource.class ` we implemented function `doRepresent()` which is processing a Json response and returning it as `Representation`.
+3. In the `RawMetricListResource.class ` we implemented function `doRepresent()` which is processing a Json response and returning it as type `Representation`.
 
 ```
 package org.ossmeter.platform.client.api;
@@ -72,7 +72,7 @@ public class RawMetricListResource extends AbstractApiResource {
 }
 ```
 
-In similar way, new service implementation with: database queries and json processing for REST API answer is to be implemented in the `doRepresent()` function. 
+Therefore, for new service implementation with database queries and json processing for REST API answer, has to be implemented in the `doRepresent()` function. 
 
 ## Comment
 
