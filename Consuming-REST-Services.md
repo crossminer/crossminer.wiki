@@ -14,4 +14,4 @@ Crossminer has REST APIs implemented through restlet framework as inherited from
 2. With the help of the Json API such as `Jackson` [tutorial link here](http://www.tutorialspoint.com/jackson/), we can serialize and deserialize the Json objects to use in our application.
 
 ## Comment
-The APIs for REST call and Json mapping depends on the type of framework and programming languages chosen. 
+The APIs for REST call and Json mapping depends on the kind of framework and programming languages chosen. 
