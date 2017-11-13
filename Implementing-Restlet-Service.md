@@ -78,4 +78,4 @@ public class RawMetricListResource extends AbstractApiResource {
 Therefore, for new service implementation with database queries and json processing for REST API answer, has to be implemented in the `doRepresent()` function. 
 
 ## Comment
-The RESTLET framework is integrated in the Osgi framework of OSSMETER platform as a plugin. The Restlet framework has its own inbuilt server running which has defined port in the `Activator `file.
+The RESTLET framework is integrated in the Osgi framework of OSSMETER platform as a plugin. The Restlet framework has its own inbuilt server running which has defined port in the `Activator.java` file.
