@@ -11,7 +11,7 @@ Crossminer has REST APIs implemented through restlet framework as inherited from
 
 `WS` is the play framework REST API that takes `url` which is `http://localhost:8182/raw/metrics` and the type of method which is `get()`. This REST API call gives the list of the metrics in the Json format.
 
-2. With the help of the Json API such as `Jackson` [tutorial link here](http://www.tutorialspoint.com/jackson/), we can serialize and deserialize the Json objects to use in our application.
+2. With the help of the Json API such as 'Jackson' [tutorial link here](http://www.tutorialspoint.com/jackson/), we can serialize and deserialize the Json objects to use in our application.
 
 ## Comment
 The APIs for REST call and Json mapping depends on the kind of framework and programming languages chosen. 
