@@ -34,7 +34,7 @@
 ### REST API
 
 <table>
-<tr><td>[[How to name CORSSMINER REST services? |Naming CORSSMINER REST Services]]</td></tr>
+<tr><td>[[How to name CROSSMINER REST services? |Naming CORSSMINER REST Services]]</td></tr>
 <tr><td>Overview to be Provided</td></tr>
 </table>
 
