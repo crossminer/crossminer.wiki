@@ -9,7 +9,7 @@ The current mongodb data model has several elements which are structured togethe
 ## Model Evolution
 We will propose here two ways of doing new model. 
 
-### CASE 1 : With the existing model
+### CASE 1 : Evolution of the existing data model
 The first way would be to make changes directly in the existing model. This option is to be used carefully as it may affect the rest of the platform modules. Therefore, it must be well checked, such that the rest of the part of the platform remains the same.
 
 A part of repository model from `org.ossmeter.repository.model/ossmeter.emf` is here 
