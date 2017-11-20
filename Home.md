@@ -55,8 +55,8 @@
 </table>
 <table>
 
-<tr><td>[[How to extend the MongoDB data model ? |Extend MongoDB Data Model ]]</td></tr>
-<tr><td>In this guideline, we describe ways to extend the mongodb data model with the existing architecture of Crossminer.</td></tr>
+<tr><td>[[How to extend the CROSSMINER data model ? |Extend MongoDB Data Model ]]</td></tr>
+<tr><td>In this guideline, we describe ways to extend the CROSSMINER Data Model  with the existing architecture of Crossminer.</td></tr>
 </table>
 
 ### TEMPLATE
