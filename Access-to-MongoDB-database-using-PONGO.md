@@ -112,6 +112,8 @@ metricprovider.sync(true);
 
 ### 4. DELETE
 
+Mongo mongo = new Mongo();
+mongo.dropDatabase("databasename");
 
 ## Comment
 This wiki has dealt with the access of MongoDB database using PONGO. To continue learning how to modify and make a new model with Pongo, we have another page here [link](https://github.com/crossminer/crossminer/wiki/Extend-MongoDB-Data-Model) . 
