@@ -1,36 +1,39 @@
 ## When to use ?
-In Crossminer platform we go through **PONGO**, a template based _Java POJO generator_ to access **MongoDB** database. With Pongo we can define the data model which generates strongly-typed Java classes. In the following guideline, we will go through the necessary steps to utilize these java classes in the crossminer modules.
+
+This guideline present how to the CROSSMINER Platform can access to his data stored in a MongoDb data base.The guideline will describe how to create a connection to the MongoDb database and how to perform CRUS operation on his datas.
 
 ## Context
-We will take a small example of Pongo Model "**Metricdepend**" to use in the guidelines below. The sample model is the abstract database model to handle the Metric dependencies. To learn about developing a model, we can go through the quick tutorial here [5 mins tutorial](https://github.com/kolovos/pongo/wiki/5-Minute-Tutorial). The small **Metricdepend** model is as shown below :
 
-```
-package org.crossminer.metricdepend.model;
+The CROSSMINER platform use a MongoDb data base to store his data. We go through **PONGO**, a template based _Java POJO generator_ to access **MongoDB** database. With Pongo we can define the data model which generates strongly-typed Java classes.
 
-@db
-class MetricProvider {
-        val MetricProviderDesc[] Metricproviders;
+In this guideligne, we will present two case : 
+* The access to MongoDb Document on from aneclipse plugin integrate to the CROSSMINER platform.
+* The access to MongoDb Document on from an external Java application.
+Then we will present how to preform basic CRUD operation with a PONGO Java data model.
 
-}
+## You want to access to MongoDB Document from an Eclipse Plugin ?
 
-class MetricProviderDesc {
-        attr String name;
-        attr String description;
-        val DependentMetricProvider[] Dependentmetricproviders;
-        attr String type;
-}
+### 1. Add a dependency to the Java Data Model
 
-class DependentMetricProvider {
-	@searchable
-	attr String metricprovidername;
-}
+### 2. Initiate a Connection to the Data Base
 
-```
-The above model has the main Node MetricProvider which has list of Metrics MetricProviderDesc which has attributes  description, name and list of dependent metricproviders.
 
-Once we have a model, we generate the Java classes using the Pongo jar files which can be downloaded from the Pongo github repository here [Pongo Download](https://github.com/kolovos/pongo/wiki/How-to-Use)
+## You want to access to MongoDB Document on from an External Java Application ?
 
-## Steps
+### 1. Add a dependency to the Java Data Model
+
+### 2. Initiate a Connection to the Data Base
+
+## Basic CRUD with a PONGO Java data model
+
+### 1. CREATE
+
+### 2. READ
+
+### 3. UPDATE
+
+### 4. DELETE
+
 
 ### Add dependencies
 
