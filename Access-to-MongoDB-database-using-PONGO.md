@@ -1,6 +1,6 @@
 ## When to use ?
 
-This guideline present how to the CROSSMINER Platform can access to his data stored in a MongoDb data base.The guideline will describe how to create a connection to the MongoDb database and how to perform CRUS operation on his datas.
+This guideline present how to the CROSSMINER Platform can access to his data stored in a MongoDb data base. The guideline describe how to create a connection to the MongoDb database and how to perform CRUS operation on platform datas.
 
 ## Context
 
@@ -10,6 +10,8 @@ In this guideligne, we will present two case :
 * The access to MongoDb Document on from aneclipse plugin integrate to the CROSSMINER platform.
 * The access to MongoDb Document on from an external Java application.
 Then we will present how to preform basic CRUD operation with a PONGO Java data model.
+
+We consider that the PONGO Java data model already exist. If it's not the case , please refer the fooling guideline to create the data model : https://github.com/crossminer/crossminer/wiki/Extend-MongoDB-Data-Model
 
 ## You want to access to MongoDB Document from an Eclipse Plugin ?
 
