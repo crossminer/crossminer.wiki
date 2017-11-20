@@ -13,15 +13,15 @@ The current data model is composed of multiple documents which are mapped to sev
 * **Source Code Repositroy managers (org.ossmeter.repository.model.'project delta manager')** : Contains configuration informations related to source codes managemeny tools.
 * **Metric Providers data models (in each metric provider plugins)** :  Each metric provider implementation contains his once data model.
 
-## Extend an Existing Data Model
+## You need to Extend an Existing Data Model ?
 
 The first way would be to make changes directly in the existing model. This option is to be used carefully as it may affect the rest of the platform modules. Therefore, it must be well checked, such that the rest of the part of the platform remains the same.
 
 ### 1. Locate the *.emf file of this data model
 
-A presented, the Pongo Java class are generated form and EMF file which describe the data model. The file can be found in the implementaion plugin of each data model.
+A presented previously, the Pongo Java class are generated form and EMF file which describe the data model. The file can be found in the implementaion plugin of each data model.
 
-Ex : the Platform data model file can be fin on the org.ossmeter.repository.model plugin (/src/org/ossmeter/repository/model/ossmeter.emf)
+Ex : the platform data model Definition File can be find on the org.ossmeter.repository.model plugin (/src/org/ossmeter/repository/model/ossmeter.emf)
 
 ### 2. Update the Data  Model description
 
@@ -76,33 +76,44 @@ You can find more information about the data model description syntax at this ur
 
 More information about Pongo  : https://github.com/kolovos/pongo/wiki
  
-## Create a new Data Model
+## You need to Create a new Data Model ?
 The second way is to evolve the data model by building a new model/ database/ collection in Mongodb. This pongo model is separate from the existing model with separate database and thus avoids issues of breaking the existing model.
 
-Here we show a small example: Lets take a case, where we would like to add a new model that handles the list  of metrics with their dependencies.
+In this case, we invite you to create a new plugin which will contain your data model.
 
+### 1. Create a new Eclipse Plug-In 
+* Create a new Eclipse Plug-In Project (
+  - In Eclipse Toolbar : File > New > Plug-In Project
+  - Name of the project : org.crossminer.**mycomponent**.repository.model
+  - Disable the generation of an Activator Class / contribution to the ui
+* Edit the MANIFEST.MF file
+  - In Dependency : add a dependency to the **org.eclipse.core.runtime** plugin
+  - In Dependency : add a dependency to the **com.googlecode.pongo.runtime** plugin
+  - In Dependency : add a dependency to the **org.apache.commons.lang3** plugin
+  - In Extentions : reference an extension point named **com.googlecode.pongo.runtime.osgi**
+* In source directory
+  - Create a package named org.crossminer.**mycomponent**.repository.model
+  - In this package create an emf file named **mycomponent.emf**
+
+A presented previously, the Pongo Java class are generated form and EMF file which describe the data model.Define your data model in this file :
+
+```package org.crossminer.mycomponent.repository.model;
+
+@db 
+class MyComponent { 
+     .... 
+}
 ```
-package org.crossminer.metricdepend.model;
+You can find more information about the data model description syntax at this url : https://github.com/kolovos/pongo/wiki/Model-Design-Guidelines
 
-@db
-class MetricProvider {
-        val MetricProviderDesc[] Metricproviders;
 
-}
+### 2. Generate the Java Class using the Pongo Tool.
+* Download the Pongo tool : https://github.com/kolovos/pongo/releases
+* Run the Pongo generator from the command line as follows: **java -jar pongo.jar  youremffile.emf**
+* Add this class in your org.crossminer.**mycomponent**.repository.model package
 
-class MetricProviderDesc {
-        attr String name;
-        attr String description;
-        val DependentMetricProvider[] Dependentmetricproviders;
-        attr String type;
-}
+More information about Pongo  : https://github.com/kolovos/pongo/wiki
 
-class DependentMetricProvider {
-	@searchable
-	attr String metricprovidername;
-}
-```
-Once we have the model, we can generate the Java classes from the jars here [5 mins tutorial](https://github.com/kolovos/pongo/wiki/5-Minute-Tutorial).
 
 ## Comment
 Here we learnt ways to modify model in the Crossminer platform. To know more about the access of data with the Pongo APIs [link here](https://github.com/crossminer/crossminer/wiki/Access-to-MongoDB-database-using-PONGO) .
