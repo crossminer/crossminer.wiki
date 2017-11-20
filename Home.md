@@ -51,12 +51,12 @@
 
 <table>
 <tr><td>[[How to access MongoDB database using PONGO ? |Access to MongoDB database using PONGO]]</td></tr>
-<tr><td>Guidelines to describe the access to MongoDB database with the Java POJO generator PONGO. </td></tr>
+<tr><td>Guideline which describe how to the access to MongoDB database using the  PONGO framework. </td></tr>
 </table>
 <table>
 
 <tr><td>[[How to extend the CROSSMINER data model ? |Extend MongoDB Data Model ]]</td></tr>
-<tr><td>This guideline describe ways to extend the CROSSMINER Data Model, stored in a MongoDb database and based on the Pongo framework</td></tr>
+<tr><td>Guideline  which describe ways to extend the CROSSMINER Data Model, stored in a MongoDb database and based on the PONGO framework</td></tr>
 </table>
 
 ### TEMPLATE
