@@ -1,10 +1,15 @@
 ## When to use ? 
 
-In this guideline, we describe ways to extend the mongodb data model with the existing architecture of Crossminer. These guidelines are needed to keep order in the crossminer platform during the evolution, such as adding a new collection/database in the MongoDB.
-
+In this guideline, we describe ways to extend the CROSSMINER data model with the existing architecture of Crossminer. These guidelines are needed to keep order in the crossminer platform during the evolution, such as adding a new collection/database in the MongoDB.
 
 ## Context 
-The current mongodb data model has several elements which are structured together with Pongo Model. The current data model exists in `org.ossmeter.repository.model`. We expect any change here, if done, should not affect the rest of the modules. In general the safest way would be to create another database collections, separated from the existing model.
+THe CROSSMINER platform use MongoBb as database. The access to the database is managed using the Pongo , a framework which manage the mapping between MongoDb documents and Java class. Each MongoDb document is mapped on a Java class which which extend the Pongo class.This Java class are generated form an emf file which describe the data model. 
+
+The current data model is composed of multiple documents which are mapped to several Pongo classes. This Java classes are organized in plugins : 
+
+* **The Platform data model (org.ossmeter.repository.model)** : Contains data related to project administration ,  metric execution process and authentification system.
+* **Source Code Repositroy managers (org.ossmeter.repository.model.'project delta manager')** : Contains configuration informations related to source codes managemeny tools.
+* **Metric Providers data models (in each metric provider plugins)** :  Each metric provider implementation contains his once data model.
 
 ## Model Evolution
 We will propose here two ways of doing new model. 
@@ -96,3 +101,4 @@ Here we learnt ways to modify model in the Crossminer platform. To know more abo
 
 
  
+***
