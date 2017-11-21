@@ -40,7 +40,7 @@
 
 <table>
 <tr><td>[[How to implement Restlet services ? |Implementing Restlet Service]]</td></tr>
-<tr><td>General guidelines for implementing RESTLET services </td></tr>
+<tr><td> Guideline which describe how to integrate and implement a REST service in CROSSMINER platform using the RESTLET framework</td></tr>
 </table>
 
 ### DATA ACCESS
