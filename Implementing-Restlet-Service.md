@@ -1,50 +1,48 @@
 ## When to use this guideline ? 
-This guideline is for creating a new REST service with the RESTLET framework in the CROSSMINER platform inherited from OSSMETER platform.
+This guideline present how to create a new REST service using the RESTLET framework in the CROSSMINER platform.
 
 ## Context 
-Crossminer project manages REST services with the RESTLET framework. Choice of Restlet framework for REST services has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform as a module `org.ossmeter.platform.client.api` in the Osgi framework.  As the Crossminer project grows, with the help of this guideline we can develop new REST services. 
+CROSSMINER project manages REST services with the RESTLET framework. Choice of Restlet framework for REST services has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform in a single OSGI plugin :  `org.crossminer.platform.services` (available soon).  
 
-## STEPS
-We explain the implementation of the REST services with the OSSMETER Restlet module implementation.
+The RESTLET framework used an embedded web server. In order to avoid to multiply the number of web servers deployed on the server, we plan to centralise all REST service implementation in the same plugin.
 
-1. In the RESTLET module `org.ossmeter.platform.client.api` of the platform, we have `APIApplication.java` file responsible for routes. The routes in `APIApplication.java` are attached in this way : 
+## You want to access to create a new REST Service ?
 
-```
+### 1. Create a new Route 
+To  register a new RESTLET service, the first step is to define the route (base url which allow to access to this service) and make the link between this route an the implementation of the service.
+
+The `org.crossminer.platform.services` plugin contained the class `PlatformRoute.java`  responsible for declaring routes.
+
+```java
 package org.ossmeter.platform.client.api;
 
 import org.restlet.Application;
 import org.restlet.Restlet;
 import org.restlet.routing.Router;
 
-public class ApiApplication extends Application {
-
+public class PlatformRoute extends Application {
 	@Override
 	public Restlet createInboundRoot() {
 		Router router = new Router(getContext());
-
 		
 		router.attach("/", PingResource.class); 	
 		router.attach("/search", SearchProjectResource.class);
-                .
-                .
-		.
+                ...
                 router.attach("/projects/p/{projectid}", ProjectResource.class);
 		router.attach("/raw/metrics", RawMetricListResource.class);
-		.
-                .
+		...
 		return router;
 	}
 }
 ```
-  
+#### Naming the Route
 `router.attach("/raw/metrics", RawMetricListResource.class);`
 
 Basically means, route path : `/raw/metrics`. The class where the service to be implemented for this path :  `RawMetricListResource.class`.
 
 Parameters to routes can be added with curly brackets `{}`.
 
-Therefore, in order to have new routes, firstly they should be attached in the `APIApplication.java` file with current platform implementation.
-
+### 2. Implement the service
 2. The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending abstract class `AbstractApiResource` which forces implementation of the abstract function `doRepresent()`in the service. The abstract class `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
 
 `public class RawMetricListResource extends AbstractApiResource `
@@ -77,5 +75,6 @@ public class RawMetricListResource extends AbstractApiResource {
 
 Therefore, for new service implementation with database queries and json processing for REST API answer, has to be implemented in the `doRepresent()` function. 
 
+### 3. Document the service
 ## Comment
-The RESTLET framework is integrated in the Osgi framework of OSSMETER platform as a plugin. The Restlet framework has its own inbuilt server running which has defined port in the `Activator.java` file.
+
