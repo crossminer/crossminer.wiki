@@ -141,11 +141,14 @@ public Representation myServiceName(Representation entity) {
 ```
 
 #### DELETE Service
-
+To do ....
 
 ### 3. Document the Service
 
+The REST services are the main integration points between platform components or between the platform and external clients. This services are the implementation of a contract between the service provider and his consumers. In order to  allow an easy integration, this contract must be documented : 
+
 ### 4. Test the Service
+To do ....
 
 ## Comment
 
