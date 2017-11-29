@@ -17,7 +17,7 @@ We consider that the PONGO Java data model already exist. If it's not the case ,
 
 ### 1. Add a dependency to the Java Data Model
 * Edit the plugin.xml file of your plugin.
-* In Dependency section, add a dependency to  the plugin whic contained the data model you went to access.
+* In Dependency section, add a dependency to  the plugin which contained the data model you went to access.
   - To **org.ossmeter.repository.model** to access data related to project administration , metric execution process and authentification system.
   - To **org.ossmeter.repository.model.'project delta manager'** to access  configuration informations related to source codes managemeny tools.
   - To  **specific metric provider plugins**  to access data related to a specific metric provider implementation contains his once data model.
