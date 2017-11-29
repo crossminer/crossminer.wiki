@@ -34,8 +34,8 @@
 ### REST API
 
 <table>
-<tr><td>[[How to name CROSSMINER REST services? |Naming CORSSMINER REST Services]]</td></tr>
-<tr><td>Overview to be Provided</td></tr>
+<tr><td>[[How to define CROSSMINER REST services routes ? |Naming CORSSMINER REST Services]]</td></tr>
+<tr><td>This guideline provide naming rules for each REST services implemented by the CROSSMINER platform</td></tr>
 </table>
 
 <table>
