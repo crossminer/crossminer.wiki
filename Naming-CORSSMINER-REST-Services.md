@@ -6,5 +6,13 @@ The REST services are the main integration points between platform components or
 
 ## Who to name a REST service ?
 
+/crossminer/ComponentName/ServiceName
+
+* **/crossminer/** : Fix part
+* _**ComponentName**_ : Name of the component which provide the service
+* _**ServiceName**_ : 
+
+
+
 ## Comment
 
