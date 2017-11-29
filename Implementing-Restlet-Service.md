@@ -2,9 +2,10 @@
 This guideline present how to create a new REST service using the RESTLET framework in the CROSSMINER platform.
 
 ## Context 
-CROSSMINER project manages REST services with the RESTLET framework. Choice of Restlet framework for REST services has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform in a single OSGI plugin :  `org.crossminer.platform.services` (available soon).  
+CROSSMINER project manages REST services with the RESTLET framework. Choice of Restlet framework for REST services has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform in a single OSGI plugin :
+* org.crossminer.platform.services (available soon).  
 
-The RESTLET framework used an embedded web server. In order to avoid to multiply the number of web servers deployed on the server, we plan to centralise all REST service implementation in the same plugin.
+The RESTLET framework used an embedded web server. In order to avoid to multiply the number of deployed web servers  , we plan to centralize all REST service implementation in the same plug-in.
 
 ## You want to access to create a new REST Service ?
 
@@ -12,11 +13,11 @@ The RESTLET framework used an embedded web server. In order to avoid to multiply
 To  register a new RESTLET service, the first step is to define the route (base url which allow to access to this service) and make the link between this route an the implementation of the service.
 
 #### Naming the Route
-The routes (base url) of services provided by the platform is normalize. Please refer to this guideline to know ho to define the route of the new service : https://github.com/crossminer/crossminer/wiki/Naming-CORSSMINER-REST-Services
+The routes (Base URL) of services provided by the platform is normalize. Please refer to this guideline to know ho to define the route of the new service : https://github.com/crossminer/crossminer/wiki/Naming-CORSSMINER-REST-Services
 
 #### Register the Route
 
-The `org.crossminer.platform.services` plugin contained the class `PlatformRoute.java`  responsible for declaring routes.
+The `org.crossminer.platform.services` plug-in contained the class `PlatformRoute.java`  responsible for declaring routes.
 
 ```java
 package org.crossminer.platform.services;
