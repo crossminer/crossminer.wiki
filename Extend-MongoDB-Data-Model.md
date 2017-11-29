@@ -1,6 +1,6 @@
 ## When to use ? 
 
-In this guideline, we describe ways to extend the CROSSMINER data model with the existing architecture of Crossminer. These guidelines are needed to keep order in the crossminer platform during the evolution, such as adding a new collection/database in the MongoDB.
+In this guideline, we describe ways to extend the CROSSMINER data model with the existing architecture of CROSSMINER. These guidelines are needed to keep order  the data layer of CROSSMINER platform during the evolution.
 
 ## Context 
 THe CROSSMINER platform use MongoBb as database. The access to the database is managed using the Pongo , a framework which manage the mapping between MongoDb documents and Java class. 
