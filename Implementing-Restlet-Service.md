@@ -21,7 +21,6 @@ The `org.crossminer.platform.services` plug-in contained the class `PlatformRout
 
 ```java
 package org.crossminer.platform.services;
-
 import org.restlet.Application;
 import org.restlet.Restlet;
 import org.restlet.routing.Router;
@@ -53,37 +52,96 @@ A route can contained some parameters. In this case, parameters are identified b
 
 ### 2. Implement the Service
 
-The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending abstract class `AbstractApiResource` which forces implementation of the abstract function `doRepresent()`in the service. The abstract class `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
+A service implementation is a Java class which extend the _ServerResource_ class provided by the RESTLET framework. 
+To create a new service create a new Class :
+* Named "_ServiceName_" + Resource.  Ex : ProjectCreationResource.java
+* On a namespace based on the  route. Ex : org.crossminer.platform.services.administration for platform administration services.
+* Who extend the org.restlet.resource.ServerResource class.
 
-`public class RawMetricListResource extends AbstractApiResource `
+#### GET Service
 
-In similar way, to have a new service implemented, it should have its class implemented extending from the `AbstractApiResource` class.
+To implement a service of type GET, create a new method : 
+* Based on the following signature : public final Representation represent() 
+* Add the @Get("json") annotation
 
-3. In the `RawMetricListResource.class ` we implemented function `doRepresent()` which is processing a Json response and returning it as a type `Representation`.
+```java
+
+@Get("json")
+public final Representation represent() {	
+  // Initialise Response Header	
+  Series<Header> responseHeaders = (Series<Header>) getResponse().getAttributes().get("org.restlet.http.headers");
+   if (responseHeaders == null) {
+    responseHeaders = new Series(Header.class);
+     getResponse().getAttributes().put("org.restlet.http.headers", responseHeaders);
+  }
+  responseHeaders.add(new Header("Access-Control-Allow-Origin", "*"));
+  responseHeaders.add(new Header("Access-Control-Allow-Methods", "GET"));
+
+  // Get Route parameter if required {projectid}
+  String projectId = (String) getRequest().getAttributes().get("projectid");
+
+
+  try {
+    ....
+    // Provide Result
+    getResponse().setStatus(Status.SUCCESS_OK);
+    return new StringRepresentation(...);
+  } catch (IOException e) {
+    StringRepresentation rep = new StringRepresentation("{\"status\":\"error\", \"message\" : \""+e.getMessage()+"\"}");
+    rep.setMediaType(MediaType.APPLICATION_JSON);
+    getResponse().setStatus(Status.CLIENT_ERROR_BAD_REQUEST);
+    return rep;
+  } 
+}
 
 ```
-package org.ossmeter.platform.client.api;
 
+You can also extend the _AbstractApiResource_ , a service class  provided by the platform and dedicate to services who request a connection to MongoDb database instead of the _ServerResource_. In this case you will have to implement the doRepresent() method.
+
+```java
 public class RawMetricListResource extends AbstractApiResource {
-
 	public Representation doRepresent() {
 		ObjectNode res = mapper.createObjectNode();
 
 		ArrayNode metrics = mapper.createArrayNode();
 		res.put("metrics", metrics);
-
-		.
-                .
-                .
-
+		...
 		return Util.createJsonRepresentation(res);
 	}
-
-
 }
 ```
 
-Therefore, for new service implementation with database queries and json processing for REST API answer, has to be implemented in the `doRepresent()` function. 
+
+#### POST Service
+
+To implement a service of type POST, crate a new method : 
+* Based on the following signature : public Representation _myServiceName_ (Representation entity)
+* Add the @Post annotation
+
+```java
+@Post
+public Representation myServiceName(Representation entity) {
+  try {
+    // Read Json Datas
+    JsonNode json = mapper.readTree(entity.getText());
+ 
+    ...
+
+    // Provide Result
+    getResponse().setStatus(Status.SUCCESS_CREATED);
+    return new StringRepresentation(...);
+
+  } catch (IOException e) {
+    StringRepresentation rep = new StringRepresentation("{\"status\":\"error\", \"message\" : \""+e.getMessage()+"\"}");
+    rep.setMediaType(MediaType.APPLICATION_JSON);
+    getResponse().setStatus(Status.CLIENT_ERROR_BAD_REQUEST);
+   return rep;
+  } 
+}
+```
+
+#### DELETE Service
+
 
 ### 3. Document the Service
 
