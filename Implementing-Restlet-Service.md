@@ -11,10 +11,15 @@ The RESTLET framework used an embedded web server. In order to avoid to multiply
 ### 1. Create a new Route 
 To  register a new RESTLET service, the first step is to define the route (base url which allow to access to this service) and make the link between this route an the implementation of the service.
 
+#### Naming the Route
+The routes (base url) of services provided by the platform is normalize. Please refer to this guideline to know ho to define the route of the new service : https://github.com/crossminer/crossminer/wiki/Naming-CORSSMINER-REST-Services
+
+#### Register the Route
+
 The `org.crossminer.platform.services` plugin contained the class `PlatformRoute.java`  responsible for declaring routes.
 
 ```java
-package org.ossmeter.platform.client.api;
+package org.crossminer.platform.services;
 
 import org.restlet.Application;
 import org.restlet.Restlet;
@@ -35,15 +40,19 @@ public class PlatformRoute extends Application {
 	}
 }
 ```
-#### Naming the Route
-`router.attach("/raw/metrics", RawMetricListResource.class);`
 
-Basically means, route path : `/raw/metrics`. The class where the service to be implemented for this path :  `RawMetricListResource.class`.
+**Route Example :**
+```java
+router.attach("/raw/metrics", RawMetricListResource.class);
+```
+* **"/raw/metrics"**: Represent the route URL.
+* **"RawMetricListResource.class"** : Represent the class where the service to be implemented for this path. 
 
-Parameters to routes can be added with curly brackets `{}`.
+A route can contained some parameters. In this case, parameters are identified by a name with curly brackets `{}`.
 
-### 2. Implement the service
-2. The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending abstract class `AbstractApiResource` which forces implementation of the abstract function `doRepresent()`in the service. The abstract class `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
+### 2. Implement the Service
+
+The implementation of the services will be in the RESTLET module. Route classes such as `RawMetricListResource.class` is implemented extending abstract class `AbstractApiResource` which forces implementation of the abstract function `doRepresent()`in the service. The abstract class `AbstractAPIResource` is also implemented in the module extended from the `ServerResource` of the Restlet framework.
 
 `public class RawMetricListResource extends AbstractApiResource `
 
@@ -75,6 +84,9 @@ public class RawMetricListResource extends AbstractApiResource {
 
 Therefore, for new service implementation with database queries and json processing for REST API answer, has to be implemented in the `doRepresent()` function. 
 
-### 3. Document the service
+### 3. Document the Service
+
+### 4. Test the Service
+
 ## Comment
 
