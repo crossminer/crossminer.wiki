@@ -6,11 +6,24 @@ The REST services are the main integration points between platform components or
 
 ## Who to name a REST service ?
 
-/crossminer/ComponentName/ServiceName
+> /crossminer/{_componentid_}/{_categoryname_}/{_servicename_}
 
 * **/crossminer/** : Fix part
-* _**ComponentName**_ : Name of the component which provide the service
-* _**ServiceName**_ : 
+* **/_componentid_/**: Name of the Architectural component which provide the service
+* **/_categoryname_/ (Optional)** : optional category of the service
+* **/_servicename_/** : Name of the rest service
+
+#### Component
+Component    | _ComponentId_
+------------ | -------------
+DevOps Dashboard | dashboard
+Workflow Execution Engine | workflow
+Knowledge Base | knowledgebase
+Metric Provider | metrics
+Administration | administration
+
+
+
 
 
 
