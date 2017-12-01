@@ -1,27 +1,27 @@
-### Administration API
+# Administration API
 The Administration API provides services related to platform administration, user management  and registration of projects to  be analyse by the platform.
 
-> Base URL : **/crossminer/administration/**
+> Base URL : **"/crossminer/administration/"**
 
-#### Project Management
+### Project Management
+Manage registration of projects analysed by the platform.
 
-<table>
-<tr><td> **Register Project** </td></td>
-    <td>POST</td></tr>
-<tr><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
-</table>
+<table><tr><td>POST</td><td> Register Project</td> <td> /crossminer/administration/projects/register</td></tr>
+</td><tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr></table>
+
+
 
 #### User Management
 
-### Project Administration
+## Project Administration
 
-### Metrics Provider API
+## Metrics Provider API
 
-### Korkflow Execution Engine API
+## Korkflow Execution Engine API
 
-### Knowledge Base API
+## Knowledge Base API
 
-### DevOps Dashboard API
+## DevOps Dashboard API
 
 
 
