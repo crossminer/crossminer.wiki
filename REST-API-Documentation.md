@@ -6,8 +6,12 @@ The Administration API provides services related to platform administration, use
 ### Project Management
 Manage registration of projects analysed by the platform.
 
-<table><tr><td>POST</td><td> Register Project</td> <td> /crossminer/administration/projects/register</td></tr>
-</td><tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr></table>
+<table>
+<tr><td>Register Project</td><td>POST</td> <td> /crossminer/administration/projects/register</td></tr>
+<tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr>
+<tr><td>Parameters</td><td>Parameters</td></tr>
+<tr><td>Response</td><td>Parameters</td></tr>
+</table>
 
 
 
