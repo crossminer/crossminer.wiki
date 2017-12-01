@@ -1,4 +1,4 @@
-## REST API DOCUMENTATION
+
 
 
 ## PLATFORM INSTALLATION
@@ -13,6 +13,8 @@
 <tr><td>Quick start guide to present how to configure the platform using a configuration file.</td></tr>
 </table>
 
+
+## REST API DOCUMENTATION
 
 ## DEVELOPMENT GUIDELINES
 
