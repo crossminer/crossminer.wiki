@@ -1,4 +1,4 @@
-# Administration API
+## Project Administration API
 The Administration API provides services related to platform administration, user management  and registration of projects to  be analyse by the platform.
 
 > Base URL : **"/crossminer/administration/"**
@@ -14,8 +14,6 @@ Manage registration of projects analysed by the platform.
 
 
 #### User Management
-
-## Project Administration
 
 ## Metrics Provider API
 
