@@ -18,6 +18,12 @@
 
 ### REST API
 
+
+<table>
+<tr><td>[[How to consume a CROSSMINER REST services ? | Access to CORSSMINER REST Services]]</td></tr>
+<tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services</td></tr>
+</table>
+
 <table>
 <tr><td>[[How to name CROSSMINER REST services ? |Naming CORSSMINER REST Services]]</td></tr>
 <tr><td>This guideline provide naming rules for each REST services routes implemented by the CROSSMINER platform</td></tr>
