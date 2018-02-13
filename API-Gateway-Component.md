@@ -37,6 +37,42 @@ In CROSSMINER, the authentification service is a sub component of the Administra
 ## Java Client
 In this section we will present how to access to services provided by the API Gatway using a java client.
 
-### Authentication
+#### Authentication
 
-### Service Invocation
+```java
+private String getAuthToken(String login,String password) throws MalformedURLException, IOException, ProtocolException {
+  // Authentication Service URI
+  URL url = new URL("http://localhost:8080/api/authentication");
+		
+  // AUthentication Request
+  HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+  connection.setDoOutput(true);
+  connection.setRequestMethod("POST");
+  connection.setRequestProperty("Content-Type", "application/json");
+		
+  String input = "{\"username\":\""+login+"\",\"password\":\""+password+"\"}";
+  OutputStream os = connection.getOutputStream();
+  os.write(input.getBytes());
+  os.flush();
+		
+  if (connection.getResponseCode() != HttpURLConnection.HTTP_OK) {
+    throw new RuntimeException("Failed : HTTP error code : "+ connection.getResponseCode());
+  }
+
+  connection.disconnect();
+		
+  // A JWT Token is return in the Header of the response
+  return connection.getHeaderField("Authorization");
+}
+```
+
+#### Service Invocation
+```java
+// Service URL
+URL url = new URL("http://localhost:8080/backend/user");
+HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+connection.setRequestMethod("GET");
+
+// Add Token to the request header
+connection.setRequestProperty("Authorization",token);
+```
