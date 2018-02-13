@@ -6,16 +6,17 @@ The CROSSMIER API Gateway :
 
 The API Gateway  is a pattern which come form microserivces echosystem. An API Gateway is a single point of entry (and control) for front end clients, which could be browser based (like the examples in this article) or mobile. The client only has to know the URL of one server, and the backend can be refactored at will with no change.
 
-The CROSSMINER integrated platform is the result of the agregation of several  
+<img src="https://zupimages.net/up/18/07/k2wp.png" width="800">
 
-[[https://zupimages.net/up/18/07/k2wp.png]]
+
 
 ## Authentication Mechanism
 The CROSSMIER API Gateway is secruized using JSON Web Tokens (JWT) mechanism.
 
-[[https://cdn-images-1.medium.com/max/1600/1*SSXUQJ1dWjiUrDoKaaiGLA.png]]
+<img src="https://cdn-images-1.medium.com/max/1600/1*SSXUQJ1dWjiUrDoKaaiGLA.png" width="600">
 
-[[https://zupimages.net/up/18/07/4i2a.png]]
+
+<img src="https://zupimages.net/up/18/07/4i2a.png" width="600">
 
 ## Impelemntation
 
