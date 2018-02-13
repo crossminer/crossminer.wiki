@@ -21,17 +21,23 @@
 
 <table>
 <tr><td>[[How to consume a CROSSMINER REST services ? | Access to CORSSMINER REST Services]]</td></tr>
-<tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services</td></tr>
+<tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services.</td></tr>
 </table>
 
 <table>
 <tr><td>[[How to name CROSSMINER REST services ? |Naming CORSSMINER REST Services]]</td></tr>
-<tr><td>This guideline provide naming rules for each REST services routes implemented by the CROSSMINER platform</td></tr>
+<tr><td>This guideline provide naming rules for each REST services routes implemented by the CROSSMINER platform.</td></tr>
+</table>
+
+
+<table>
+<tr><td>[[How to configure API Gateway in order to integrate a new  REST service ? |API Gateway Configuration]]</td></tr>
+<tr><td>Customers access CROSSMINER services through the CROSSMINER API Gateway. This guideline present how to configure the API Gateway to integrate new  remote service provider. </td></tr>
 </table>
 
 <table>
 <tr><td>[[How to implement Restlet services ? |Implementing Restlet Service]]</td></tr>
-<tr><td> Guideline which describe how to integrate and implement a REST service in CROSSMINER platform using the RESTLET framework</td></tr>
+<tr><td> Guideline which describe how to integrate and implement a REST service in CROSSMINER platform using the RESTLET framework.</td></tr>
 </table>
 
 ### DATA ACCESS
