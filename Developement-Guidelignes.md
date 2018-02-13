@@ -20,7 +20,7 @@
 
 
 <table>
-<tr><td>[[How to consume a CROSSMINER REST services ? | Access to CORSSMINER REST Services]]</td></tr>
+<tr><td>[[How to consume a CROSSMINER REST services ? | Consuming REST Services]]</td></tr>
 <tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services.It adress authentication issues</td></tr>
 </table>
 
