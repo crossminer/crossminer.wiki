@@ -13,6 +13,8 @@ The CROSSMINER integrated platform is the result of the agregation of several
 ## Authentication Mechanism
 The CROSSMIER API Gateway is secruized using JSON Web Tokens (JWT) mechanism.
 
+[[https://cdn-images-1.medium.com/max/1600/1*SSXUQJ1dWjiUrDoKaaiGLA.png]]
+
 [[https://zupimages.net/up/18/07/4i2a.png]]
 
 ## Impelemntation
