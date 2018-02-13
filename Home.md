@@ -18,11 +18,6 @@
 
 
 <table>
-<tr><td>[[API Gateway Component |API Gateway Component]]</td></tr>
-<tr><td>The API Gateway allow to access to all CROSSMINER REST servicies using a centralised and securised common gateway.</td></tr>
-</table>
-
-<table>
 <tr><td>[[REST API DOCUMENTATION |REST API Documentation]]</td></tr>
 <tr><td>Reference documentation of REST services provided by the CORSSMINER platform.</td></tr>
 </table>
@@ -33,6 +28,12 @@
 <tr><td>[[DEVELOPMENT GUIDELINES |Developement Guidelignes]]</td></tr>
 <tr><td>Collection of Architectural and Technical guidelines dedicated to CROSSMINERS developers.</td></tr>
 </table>
+
+<table>
+<tr><td>[[API Gateway Component |API Gateway Component]]</td></tr>
+<tr><td>The API Gateway allow to access to all CROSSMINER REST servicies using a centralised and securised common gateway.</td></tr>
+</table>
+
 
 ## DOCKER IMAGES
 
