@@ -1,7 +1,7 @@
 ### SERVICE INTEGRATION
 
 <table>
-<tr><td>[[Which technology to choose for adding new service in CROSSMINER ?| Component's Technology]]</td></tr>
+<tr><td>[[Constraintes related to Service integration in CROSSMINER ?| Component's Technology]]</td></tr>
 <tr><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
 </table>
 
