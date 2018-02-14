@@ -30,7 +30,7 @@
 </table>
 
 <table>
-<tr><td>[[API Gateway Component |API Gateway Component]]</td></tr>
+<tr><td>[[API GATEWAY COMPONENT |API Gateway Component]]</td></tr>
 <tr><td>The API Gateway allow to access to all CROSSMINER REST servicies using a centralised and securised common gateway.</td></tr>
 </table>
 
