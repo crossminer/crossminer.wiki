@@ -38,45 +38,16 @@ The implementation of the gateway is based on Zuul proxy, a component of the spr
 
 https://projects.spring.io/spring-cloud/spring-cloud.html#_router_and_filter_zuul
 
-## Client
-In this section we will present how to access to services provided by the API Gatway using a java client.
+## API Gate Configuration
 
-#### Authentication
+<table>
+<tr><td>[[How to configure API Gateway in order to integrate a new  REST service ? |API Gateway Configuration]]</td></tr>
+<tr><td>Customers access CROSSMINER services through the CROSSMINER API Gateway. This guideline present how to configure the API Gateway to integrate new  remote service provider. </td></tr>
+</table>
 
-```java
-private String getAuthToken(String login,String password) throws MalformedURLException, IOException, ProtocolException {
-  // Authentication Service URI
-  URL url = new URL("http://localhost:8080/api/authentication");
-		
-  // AUthentication Request
-  HttpURLConnection connection = (HttpURLConnection) url.openConnection();
-  connection.setDoOutput(true);
-  connection.setRequestMethod("POST");
-  connection.setRequestProperty("Content-Type", "application/json");
-		
-  String input = "{\"username\":\""+login+"\",\"password\":\""+password+"\"}";
-  OutputStream os = connection.getOutputStream();
-  os.write(input.getBytes());
-  os.flush();
-		
-  if (connection.getResponseCode() != HttpURLConnection.HTTP_OK) {
-    throw new RuntimeException("Failed : HTTP error code : "+ connection.getResponseCode());
-  }
+## Client Implementation
 
-  connection.disconnect();
-		
-  // A JWT Token is return in the Header of the response
-  return connection.getHeaderField("Authorization");
-}
-```
-
-#### Service Invocation
-```java
-// Service URL
-URL url = new URL("http://localhost:8080/backend/user");
-HttpURLConnection connection = (HttpURLConnection) url.openConnection();
-connection.setRequestMethod("GET");
-
-// Add Token to the request header
-connection.setRequestProperty("Authorization",token);
-```
+<table>
+<tr><td>[[How to consume a CROSSMINER REST services ? | Consuming REST Services]]</td></tr>
+<tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services.It adress authentication issues</td></tr>
+</table>
