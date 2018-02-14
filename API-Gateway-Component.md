@@ -38,12 +38,20 @@ The implementation of the gateway is based on Zuul proxy, a component of the spr
 
 https://projects.spring.io/spring-cloud/spring-cloud.html#_router_and_filter_zuul
 
-## API Gate Configuration
+## API Gateway Configuration
 
 <table>
 <tr><td>[[How to configure API Gateway in order to integrate a new  REST service ? |API Gateway Configuration]]</td></tr>
 <tr><td>Customers access CROSSMINER services through the CROSSMINER API Gateway. This guideline present how to configure the API Gateway to integrate new  remote service provider. </td></tr>
 </table>
+
+## Packaging Form Sources
+Maven Packaging
+```shell
+mvn -Pprod install
+```
+
+## Execution 
 
 ## Client Implementation
 
