@@ -33,6 +33,7 @@ In CROSSMINER, the authentification service is a sub component of the Administra
 <img src="https://zupimages.net/up/18/07/4i2a.png" width="600">
 
 ## Impelemntation
+TODO
 
 ## Java Client
 In this section we will present how to access to services provided by the API Gatway using a java client.
