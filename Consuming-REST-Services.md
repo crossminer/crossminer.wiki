@@ -17,8 +17,14 @@ The api gateway is in charge to redirect the client request to the right service
 
 ## Platform Authentication
 
-<img src="https://cdn.auth0.com/content/jwt/jwt-diagram.png" width="600">
+The CROSSMIER API Gateway is secruized using JSON Web Tokens (JWT https://jwt.io).
+1. To obtain an access to a specific service, the client must authenticate with the authentication service.If the authentication success,he recived a web token that should be include in the header of all of his future requests.
+1. When the client request a specific service, the api gateway valivate the token from the authentication  service. If the token is valide, the api gateway transmite the request to the related service.
 
+
+**Authentication in Java**
+
+Retrieve a Web Tokens from authentication service
 ```java
 private String getAuthToken(String login,String password) throws MalformedURLException, IOException, ProtocolException {
   // Authentication Service URI
@@ -45,9 +51,22 @@ private String getAuthToken(String login,String password) throws MalformedURLExc
   return connection.getHeaderField("Authorization");
 }
 ```
+
+**REST Service Call**
 ```
 curl -d '{"username":"admin", "password":"admin"}' -H "Content-Type: application/json" -X POST http://localhost:8080/api/authentication
 ```
 ## Service Consumption
+To consume a REST service provided by the integrated platform, the client must include the Token in the header of his request.
+
+ ```java
+// Service URL
+URL url = new URL("http://localhost:8080/backend/user");
+HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+connection.setRequestMethod("GET");
+
+// Add Token to the request header
+connection.setRequestProperty("Authorization",token);
+```
 
 ## Comment
