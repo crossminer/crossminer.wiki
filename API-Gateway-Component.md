@@ -34,7 +34,8 @@ In CROSSMINER, the authentification service is a sub component of the Administra
 
 ## Implementation
 
-The implementation of the gateway is based on Zuul proxy, a component of the spring-cloud project.
+The implementation of the gateway is based on Zuul proxy, a component of the spring-cloud project, an extention ofthe spring framework dedicated to microservices architectures.
+
 https://projects.spring.io/spring-cloud/spring-cloud.html#_router_and_filter_zuul
 
 ## Client
