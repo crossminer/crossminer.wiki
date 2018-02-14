@@ -51,8 +51,12 @@ Maven Packaging
 mvn -Pprod install
 ```
 
-## API Gateway Execution 
-
+## API Gateway Execution
+1. complete an put the  "application.properties" configuration file in the rxrcution directory. 
+1. Executer the crossmeter-api-gateway-1.0.0.jar Jar.
+```shell
+java -jar crossmeter-api-gateway-1.0.0.jar
+```
 ## Client Implementation
 
 <table>
