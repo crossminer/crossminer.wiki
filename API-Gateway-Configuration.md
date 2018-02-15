@@ -28,6 +28,33 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 
 ### Routing : Authentication Service Configuration
 
+<table>
+<tr><td><b>id : </b>zuul.routes.auth-center.path</td><td><b>default :</b> /api/authentication/**</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
+<table>
+<tr><td><b>id : </b>zuul.routes.auth-center.url</td><td><b>default :</b> NA</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
+<table>
+<tr><td><b>id : </b>zuul.routes.auth-center.sensitiveHeaders</td><td><b>default :</b> Cookie,Set-Cookie</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
+<table>
+<tr><td><b>id : </b>zuul.routes.auth-center.stripPrefix</td><td><b>default :</b> false</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
 ### Routing : Service Configuration
+
+
+<table>
+<tr><td><b>id : </b>zuul.routes.**servicename**.path</td><td><b>default :</b> NA</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
+
+<table>
+<tr><td><b>id : </b>zuul.routes.**servicename**.url</td><td><b>default :</b> NA</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
