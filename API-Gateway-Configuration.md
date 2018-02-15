@@ -59,7 +59,7 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 <tr><td colspan="3"></td></tr>
 </table>
 
-### Complete configuration file example
+### Configuration file example
 
 ```
 #API Gateway Port
