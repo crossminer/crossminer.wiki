@@ -1,3 +1,10 @@
+## When to use this guideline ? 
+
+This guideline present how to configure the CROSSMINER Gateway in order to integrate a new remote REST API.
+
+## Context 
+
+
 The CROSSMINER Gateway can be configured by the intermediary of an external property file (application.properties) to place in the execution directory of the CROSSMINER Gateway component. This file allow to configure the routing of requests send to the gateway an some security parameters.
 
 
@@ -30,20 +37,20 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 
 <table>
 <tr><td><b>id : </b>zuul.routes.auth-center.path</td><td><b>default :</b> /api/authentication/**</td></tr>
-<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Relative path of the authentication service.</td></tr>
 </table>
 <table>
 <tr><td><b>id : </b>zuul.routes.auth-center.url</td><td><b>default :</b> NA</td></tr>
-<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">URL of the authentification server. Example :http://127.0.0.1:8081/ </td></tr>
 </table>
 <table>
 <tr><td><b>id : </b>zuul.routes.auth-center.sensitiveHeaders</td><td><b>default :</b> Cookie,Set-Cookie</td></tr>
-<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Specify a list of ignored headers as part of the route configuration which will be not leaking downstream into external servers.</td></tr>
 </table>
 
 <table>
 <tr><td><b>id : </b>zuul.routes.auth-center.stripPrefix</td><td><b>default :</b> false</td></tr>
-<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Switch off the stripping of the service-specific prefix from individual routes</td></tr>
 </table>
 
 ### Routing : Service Configuration
@@ -51,12 +58,12 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 
 <table>
 <tr><td><b>id : </b>zuul.routes.**servicename**.path</td><td><b>default :</b> NA</td></tr>
-<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Relative path of the incoming service which will be redirected. Example : /test1/**</td></tr>
 </table>
 
 <table>
 <tr><td><b>id : </b>zuul.routes.**servicename**.url</td><td><b>default :</b> NA</td></tr>
-<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Redirection URL of the route. Example : http://127.0.0.1:8082/test1</td></tr>
 </table>
 
 ### Configuration file example
