@@ -10,6 +10,17 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 
 ### Routing : Service Configuration
 
+To reference a new remote REST API in the gateway, you have to add  2 new properties in the application.properties configuration file : the relative path of services  which will be integrated to this route and the redirection URL.All requests sent to the gateway which start by this relatice path will be redirected to the output url after the authentication process. 
+
+Examples : 
+* api gateway url = http://85.36.10.13:8080
+* path = /administration/**
+* url = http://85.36.10.12:8082/administration
+
+The request http://85.36.10.13:8080/administration/project/create will be redirected to http://85.36.10.12:8082/administration/project/create
+
+
+
 
 <table>
 <tr><td><b>id : </b>zuul.routes.**servicename**.path</td><td><b>default :</b> NA</td></tr>
@@ -32,3 +43,7 @@ zuul.routes.test1.url=http://127.0.0.1:8082/test1
 zuul.routes.test2.path=/test2/**
 zuul.routes.test2.url=http://127.0.0.1:8083/test2
 ```
+
+## Comments
+
+More information about API Gateway configuration : [[API Gateway Component]]
