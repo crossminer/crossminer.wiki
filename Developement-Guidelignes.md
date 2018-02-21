@@ -1,10 +1,7 @@
 ### SERVICE INTEGRATION
 
 
-<table>
-<tr><td>[[Constraintes related to Service integration in CROSSMINER | Component's Technology]]</td></tr>
-<tr><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
-</table>
+
 
 <table>
 <tr><td>[[How to name CROSSMINER components ? |CROSSMINER Component Naming]]</td></tr>
@@ -14,6 +11,11 @@
 <table>
 <tr><td>[[How to manage  Licensing ? |CROSSMINER Licensing]]</td></tr>
 <tr><td>Guideline describing licensing requirements for crossminer components.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Constraintes related to Service integration in CROSSMINER | Component's Technology]]</td></tr>
+<tr><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
 </table>
 
 <table>
