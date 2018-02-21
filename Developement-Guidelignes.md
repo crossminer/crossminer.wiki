@@ -1,38 +1,48 @@
 ### SERVICE INTEGRATION
 
+
 <table>
-<tr><td>[[Constraintes related to Service integration in CROSSMINER ?| Component's Technology]]</td></tr>
+<tr><td>[[Constraintes related to Service integration in CROSSMINER | Component's Technology]]</td></tr>
 <tr><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
 </table>
 
 <table>
+<tr><td>[[How to name CROSSMINER components ? |CROSSMINER Component Naming]]</td></tr>
+<tr><td>Guideline describing naming constraints for a new crossminer component (component name  / java namespace / maven artefact id and group id...)</td></tr>
+</table>
+
+<table>
+<tr><td>[[How to manage  Licensing ? |CROSSMINER Licensing]]</td></tr>
+<tr><td>Guideline describing licensing requirements for crossminer components.</td></tr>
+</table>
+
+<table>
 <tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | OSGI Component Integration]]</td></tr>
-<tr><td>Overview to be Provided</td></tr>
+<tr><td>Todo</td></tr>
 </table>
 
 <table>
 <tr><td>[[How to communicate between OSGI plugin using JMS ? |OSGI Plugin Communication]]</td></tr>
-<tr><td>Overview to be Provided</td></tr>
+<tr><td>Todo</td></tr>
 </table>
 
 
 ### REST API
-
-
-<table>
-<tr><td>[[How to consume a CROSSMINER REST services ? | Consuming REST Services]]</td></tr>
-<tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services.It adress authentication issues</td></tr>
-</table>
+**Each implemented REST services must be documented : [[REST API DOCUMENTATION |REST API Documentation]]** 
 
 <table>
 <tr><td>[[How to name CROSSMINER REST services ? |Naming CORSSMINER REST Services]]</td></tr>
 <tr><td>This guideline provide naming rules for each REST services routes implemented by the CROSSMINER platform.</td></tr>
 </table>
 
-
 <table>
 <tr><td>[[How to configure the CROSSMETER Gateway in order to integrate a new  REST service ? |API Gateway Configuration]]</td></tr>
 <tr><td>Customers access CROSSMINER services through the CROSSMINER API Gateway. This guideline present how to configure the API Gateway to integrate new  remote service provider. </td></tr>
+</table>
+
+<table>
+<tr><td>[[How to consume a CROSSMINER REST services ? | Consuming REST Services]]</td></tr>
+<tr><td>This guideline is dedicated to clients which would like to used CORSSMINER REST Services.It adress authentication issues</td></tr>
 </table>
 
 <table>
