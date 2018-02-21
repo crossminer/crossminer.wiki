@@ -290,7 +290,7 @@ version(s), and exceptions or additional permissions here}."
 ## Source File header
 All sources files of each CROSSMINER component projects must have a license Header. This file must be fill with the name of organization of the partner who have implemented the file ( example : Softeam,University of York ...).
 
-Optionally an "And Others" cold be add to indicate that this file is a result of a collaboration between several organization.
+Optionally an "And Others" following the name of the main contributor can be added to indicate that this file is a result of a collaboration between several organization.
 
 **Example of Java license header file**
 ```java
