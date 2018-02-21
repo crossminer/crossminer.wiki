@@ -4,17 +4,17 @@
 ## PLATFORM INSTALLATION
 
 <table>
-<tr><td>[[How to run the platform ? |Running the platform]]</td></tr>
+<tr><td>[[RUN THE PLATFORM FROM SOURCE  |Running the platform]]</td></tr>
 <tr><td>Quick start guide to get the CROSSMINER platform running from source on an Eclipse developement environment.</td></tr>
 </table>
 
 <table>
-<tr><td>[[How to configure the platform ? |Platform configuration]]</td></tr>
+<tr><td>[[CONFIGURE THE PLATFORM |Platform configuration]]</td></tr>
 <tr><td>Quick start guide to present how to configure the platform using a configuration file.</td></tr>
 </table>
 
 <table>
-<tr><td>[[OSSMETER |Docker Ossmeter]]</td></tr>
+<tr><td>[[RUN THE OSSMETER  PLATFORM FROM DOCKER IMAGE|Docker Ossmeter]]</td></tr>
 <tr><td>How to build and run the Ossmeter docker image.</td></tr>
 </table>
 
