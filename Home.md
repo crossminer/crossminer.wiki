@@ -35,6 +35,11 @@
 <tr><td>Collection of Architectural and Technical guidelines dedicated to CROSSMINERS developers.</td></tr>
 </table>
 
+<table>
+<tr><td>[[TECHNICAL GUIDELINES |Technical Guidelignes]]</td></tr>
+<tr><td>Collection of Architectural and Technical guidelines dedicated to CROSSMINERS developers.</td></tr>
+</table>
+
 ## ARCHITECTURE GUIDELINES
 
 <table>
