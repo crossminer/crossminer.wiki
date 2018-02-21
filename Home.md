@@ -13,6 +13,12 @@
 <tr><td>Quick start guide to present how to configure the platform using a configuration file.</td></tr>
 </table>
 
+<table>
+<tr><td>[[OSSMETER |Docker Ossmeter]]</td></tr>
+<tr><td>How to build and run the Ossmeter docker image.</td></tr>
+</table>
+
+
 
 ## REST API DOCUMENTATION
 
@@ -29,15 +35,10 @@
 <tr><td>Collection of Architectural and Technical guidelines dedicated to CROSSMINERS developers.</td></tr>
 </table>
 
+## ARCHITECTURE GUIDELINES
+
 <table>
 <tr><td>[[API GATEWAY COMPONENT |API Gateway Component]]</td></tr>
 <tr><td>The API Gateway allow to access to all CROSSMINER REST servicies using a centralised and securised common gateway.</td></tr>
 </table>
 
-
-## DOCKER IMAGES
-
-<table>
-<tr><td>[[OSSMETER |Docker Ossmeter]]</td></tr>
-<tr><td>How to build and run the Ossmeter docker image.</td></tr>
-</table>
