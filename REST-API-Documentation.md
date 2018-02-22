@@ -11,6 +11,11 @@ Manage registration of projects analysed by the platform.
 <tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr>
 </table>
 
+<table>
+<tr><td>[[Register Project|REST API : Register Project]]</td><td>POST</td> <td> /administration/projects/register</td></tr>
+<tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr>
+</table>
+
 
 
 #### User Management
