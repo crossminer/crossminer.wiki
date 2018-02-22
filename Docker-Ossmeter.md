@@ -10,6 +10,13 @@ The Docker image is composed of 4 services:
 * oss-slave: service corresponding to the OSSMETER slaves responsible for the analysis of software projects. There can be several slaves serving the same master for load balancing.
 * oss-db: service responsible for the the storage of OSSMETER data. Uses a MongoDB image.
 
+The database comes pre-populated with a project and a user. The loaded dump comes from [md2manoppello's repo](https://github.com/md2manoppello/OSSMETER_DUMP). Login information:
+
+* user: demo@crossminer.org
+* password: demo18
+
+Custom quality is in the user object (demo@crossminer.org) stored in the users collection of users db. It resembles the [demo quality model](https://github.com/crossminer/crossminer/blob/dev/web/org-ossmeter-webapp/conf/quality/qualitymodel.json).
+
 ## Running the Ossmeter docker image
 
 The easiest way to build the full stack is to run the docker-compose file:
