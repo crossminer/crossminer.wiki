@@ -9,7 +9,7 @@
 
 <table>
 <tr><td><b>Name</b></td> <td> <b>Description</b></td><td> <b>Details</b></td></tr>
-<tr><td>q</td> <td>Name of the project to retrive</td><td></td></tr>
+<tr><td>q</td> <td>Name of the project to retrive</td><td>Required String.</td></tr>
 </table>
 
 #### Parameters
