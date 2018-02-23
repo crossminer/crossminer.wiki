@@ -1,23 +1,35 @@
 <table>
-<tr><td><b>POST</b></td> <td></td></tr>
-<tr><td colspan="2"></td></tr>
-<tr><td colspan="2"> <b>Implemented by : </b></td></tr>
+<tr><td><b>GET</b></td> <td>/metricprovider/factoids</td></tr>
+<tr><td colspan="2">Retrieve a list of factoids supported by the platform.</td></tr>
+<tr><td colspan="2"> <b>Implemented by : </b> not yet implemented.</td></tr>
 </table>
 
 
 #### URL Parameters
-
-<table>
-<tr><td><b>Name</b></td> <td> <b>Description</b></td><td> <b>Details</b></td></tr>
-<tr><td></td> <td></td><td></td></tr>
-</table>
+AN
 
 #### Parameters
-```json
-
-```
+NA
 #### Response
 
 ```json
-
+200(OK)
+Content-Type: application/json
+[
+{
+"id": "cocomo",
+"name": "Cocomo",
+"summary": "....",
+"dependencies": []
+},{
+"id": "org.ossmeter.factoid.bugs.channelusage.BugsChannelUsageFactoid",
+"name": "Bug Channel Usage",
+"summary": "...",
+"dependencies": [
+"org.ossmeter.metricprovider.historic.bugs.newbugs.model.BugsNewBugsHistoricMetric",
+"org.ossmeter.metricprovider.historic.bugs.comments.model.BugsCommentsHistoricMetric",
+"org.ossmeter.metricprovider.historic.bugs.patches.model.BugsPatchesHistoricMetric"
+]
+}
+]
 ```
