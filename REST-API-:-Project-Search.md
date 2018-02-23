@@ -8,7 +8,7 @@
 #### URL Parameters
 
 <table>
-<tr><td><b>Name</b></td> <td> <b>Description</b></td><td> <b>Details</b></td>/tr>
+<tr><td><b>Name</b></td> <td> <b>Description</b></td><td> <b>Details</b></td></tr>
 <tr><td></td> <td></td><td></td></tr>
 </table>
 
