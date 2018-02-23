@@ -1,9 +1,9 @@
 <table>
 <tr><td><b>GET</b></td> <td>/administration/projects/{projectId}</td></tr>
 <tr><td colspan="2">Retrieve the metadata of a specific project</td></tr>
-<tr><td colspan="2"> <b>Implemented by : not yest implemented</b></td></tr>
 </table>
- 	
+
+<b>Implemented by : </b> not yest implemented<
 
 #### URL Parameters
 
