@@ -6,14 +6,8 @@ The Administration API provides services related to platform administration, use
 ### Project Management
 Manage registration of projects analysed by the platform.
 
-
 <table>
-<tr><td>[[Projects List|REST API : Projects List]]</td><td>POST</td> <td> /administration/projects</td></tr>
-<tr><td colspan="3">Retrieve a list of monitored projects.</td></tr>
-</table>
-
-<table>
-<tr><td>[[Paginated Projects List|REST API : Paginated Projects List]]</td><td>POST</td> <td> /administration/projects/{page}</td></tr>
+<tr><td>[[Projects List|REST API : Projects List]]</td><td>POST</td> <td> /administration/projects/{page}</td></tr>
 <tr><td colspan="3">Retrieve a list of monitored projects.</td></tr>
 </table>
 
