@@ -1,6 +1,7 @@
 <table>
 <tr><td>POST</td> <td> /administration/projects</td></tr>
 <tr><td colspan="2">Retrieve a list of monitored projects.</td></tr>
+<tr><td colspan="2"> <b>Implemented by : </b> not yet implemented </td></tr>
 </table>
 
 #### URL Parameters
