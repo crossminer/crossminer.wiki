@@ -71,7 +71,7 @@ sations are defined in the MetVis language</td></tr>
 </table>
 
 <table>
-<tr><td>[[Project Metric Provider Data|REST API : Project Metric Provider Data]]</td><td>GET</td> <td> /metricprovider/raw/projects/p/{projectId}/m/{metricId}</td></tr>
+<tr><td>[[Metric  Data|REST API : Metric Provider]]</td><td>GET</td> <td> /metricprovider/raw/projects/p/{projectId}/m/{metricId}</td></tr>
 <tr><td colspan="3">Retrieve the raw data of a project’s metric provider. This is essentially a
 JSON dump of the metric provider’s MongoDB collection.</td></tr>
 </table>
