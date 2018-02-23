@@ -5,7 +5,7 @@
 
 #### URL Parameters
 <table>
-<tr><td><b>Name</b></td> <td> <b>Description</b></td><td> <b>Details</b></td>/tr>
+<tr><td><b>Name</b></td> <td> <b>Description</b></td><td> <b>Details</b></td></tr>
 <tr><td>page</td> <td>This parameter specifies the number of pages to be returned by
 the server.</td><td>Optional, integer value.</td></tr>
 <tr><td>size</td> <td>This parameter specifies the size of a page.</td><td>Optional, integer value.</td></tr>
