@@ -18,7 +18,7 @@ Component    | _ComponentId_
 DevOps Dashboard | dashboard
 Workflow Execution Engine | workflow
 Knowledge Base | knowledgebase
-Metric Provider | metrics
+Metric Provider | metricprovider
 Administration | administration
 
 
