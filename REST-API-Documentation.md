@@ -7,8 +7,8 @@ The Administration API provides services related to platform administration, use
 Manage registration of projects analysed by the platform.
 
 <table>
-<tr><td>[[Register Project|REST API : Register Project]]</td><td>POST</td> <td> /administration/projects/register</td></tr>
-<tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr>
+<tr><td>[[Register Project|REST API : Import Project]]</td><td>POST</td> <td> /administration/projects/import</td></tr>
+<tr><td colspan="3">Import a new project to be analyzed by the platform. Take as input the URL of the repository of the project to import.</td></tr>
 </table>
 
 <table>
