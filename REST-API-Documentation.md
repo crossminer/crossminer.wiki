@@ -47,14 +47,14 @@ sations are defined in the MetVis language</td></tr>
 </table>
 
 <table>
-<tr><td>[[Project Metric Provider Data  | REST API : Project Metric Provider Data]]</td><td>GET</td> <td> /metricprovider/projects/p/{projectId}/f</td></tr>
+<tr><td>[[Metric Visualisation  | REST API : Metric Visualisation Data]]</td><td>GET</td> <td> /metricprovider/projects/p/{projectId}/f</td></tr>
 <tr><td colspan="3">Retrieve a list of project factoids. Factoids are components, which are
 used to aggregate low level metric providers.</td></tr>
 </table>
 
 
 <table>
-<tr><td>[[Project Factoid|REST API : Project Factoid]]</td><td>GET</td> <td> /metricprovider/projects/p/{projectId}/f/{factoidId}</td></tr>
+<tr><td>[[List of Project Factoids|REST API : List of Project Factoids]]</td><td>GET</td> <td> /metricprovider/projects/p/{projectId}/f</td></tr>
 <tr><td colspan="3">Retrieve the data of a specific factoid for a project.</td></tr>
 </table>
 
@@ -78,7 +78,7 @@ form.</td></tr>
 
 
 <table>
-<tr><td>[[List of Factoids|REST API : List of Factoids]]</td><td>GET</td> <td> /metricprovider/raw/projects/p/{projectId}/m/{metricId}</td></tr>
+<tr><td>[[Project Metric Provider Data|REST API : Project Metric Provider Data]]</td><td>GET</td> <td> /metricprovider/raw/projects/p/{projectId}/m/{metricId}</td></tr>
 <tr><td colspan="3">Retrieve the raw data of a project’s metric provider. This is essentially a
 JSON dump of the metric provider’s MongoDB collection.</td></tr>
 </table>
