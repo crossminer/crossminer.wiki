@@ -13,7 +13,7 @@ Manage registration of projects analysed by the platform.
 </table>
 
 <table>
-<tr><td>[[Project|REST API : Project]]</td><td>POST</td> <td> /administration/projects/search</td></tr>
+<tr><td>[[Project Search|REST API : Project Search]]</td><td>POST</td> <td> /administration/projects/search</td></tr>
 <tr><td colspan="3">Retrieve a list of monitored projects base on a search query</td></tr>
 </table>
 
