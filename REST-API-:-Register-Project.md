@@ -5,6 +5,7 @@
 
 
 #### Parameter
+```json
 {
   "name":"..",
   "homepage":"...",
@@ -25,9 +26,9 @@
       "newsgroup":"..."
    }]
 }
-
+```
 #### Response
-
+```json
 200(OK)
 Content-Type: application/json
 {
@@ -43,3 +44,4 @@ Content-Type: application/json
   shortName: "epsilon"
   "description" :"Epsilon is a family of languages ..."
 }
+```
