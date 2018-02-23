@@ -2,8 +2,10 @@
 This guideline present how to create a new REST service using the RESTLET framework in the CROSSMINER platform.
 
 ## Context 
-CROSSMINER project manages REST services with the RESTLET framework. Choice of Restlet framework for REST services has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform in a single OSGI plugin :
-* org.crossminer.platform.services (available soon).  
+CROSSMINER project manages REST services with the RESTLET framework. 
+
+The usage of Restlet framework  has been inherited from the OSSMETER platform. The RESTLET framework is integrated in the platform in a single OSGI plugin :
+* org.eclipse.crossmeter.platform.client.api.  
 
 The RESTLET framework used an embedded web server. In order to avoid to multiply the number of deployed web servers  , we plan to centralize all REST service implementation in the same plug-in.
 
