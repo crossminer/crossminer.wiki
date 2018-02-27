@@ -1,8 +1,5 @@
 # INTEGRATION GUIDELIGNES
 
-
-
-
 <table>
 <tr><td>[[How to name CROSSMINER components ? |CROSSMINER Component Naming]]</td></tr>
 <tr><td>Guideline describing naming constraints for a new crossminer component (component name  / java namespace / maven artefact id and group id...)</td></tr>
@@ -21,17 +18,6 @@
 
 # TECHNICAL GUIDELIGNES
 
-### OSGI
-
-<table>
-<tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | OSGI Component Integration]]</td></tr>
-<tr><td>Todo</td></tr>
-</table>
-
-<table>
-<tr><td>[[How to communicate between OSGI plugin using JMS ? |OSGI Plugin Communication]]</td></tr>
-<tr><td>Todo</td></tr>
-</table>
 
 
 ### REST API
@@ -64,6 +50,19 @@
 
 <tr><td>[[How to extend the CROSSMINER data model ? |Extend MongoDB Data Model ]]</td></tr>
 <tr><td>Guideline  which describe ways to extend the CROSSMINER Data Model, stored in a MongoDb database and based on the PONGO framework</td></tr>
+</table>
+
+
+### OSGI
+
+<table>
+<tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | OSGI Component Integration]]</td></tr>
+<tr><td>Todo</td></tr>
+</table>
+
+<table>
+<tr><td>[[How to communicate between OSGI plugin using JMS ? |OSGI Plugin Communication]]</td></tr>
+<tr><td>Todo</td></tr>
 </table>
 
 ### TEMPLATE
