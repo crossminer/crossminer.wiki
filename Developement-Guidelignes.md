@@ -1,4 +1,4 @@
-### SERVICE INTEGRATION
+# INTEGRATION GUIDELIGNES
 
 
 
@@ -9,14 +9,19 @@
 </table>
 
 <table>
+<tr><td>[[How to name CROSSMINER REST services ? |Naming CORSSMINER REST Services]]</td></tr>
+<tr><td>This guideline provide naming rules for each REST services routes implemented by the CROSSMINER platform.</td></tr>
+</table>
+
+<table>
 <tr><td>[[How to manage  Licensing ? |CROSSMINER Licensing]]</td></tr>
 <tr><td>Guideline describing licensing requirements for crossminer components.</td></tr>
 </table>
 
-<table>
-<tr><td>[[Constraintes related to Service integration in CROSSMINER | Component's Technology]]</td></tr>
-<tr><td>Guideline describing several technological alternatives to integrate a new service in CROSSMINER architecture.</td></tr>
-</table>
+
+# TECHNICAL GUIDELIGNES
+
+### OSGI
 
 <table>
 <tr><td>[[How to integrate OSGI service plugin in CROSSMINER Architecture? | OSGI Component Integration]]</td></tr>
@@ -32,10 +37,7 @@
 ### REST API
 **Each implemented REST services must be documented : [[REST API DOCUMENTATION |REST API Documentation]]** 
 
-<table>
-<tr><td>[[How to name CROSSMINER REST services ? |Naming CORSSMINER REST Services]]</td></tr>
-<tr><td>This guideline provide naming rules for each REST services routes implemented by the CROSSMINER platform.</td></tr>
-</table>
+
 
 <table>
 <tr><td>[[How to configure the CROSSMETER Gateway in order to integrate a new  REST service ? |API Gateway Configuration]]</td></tr>
