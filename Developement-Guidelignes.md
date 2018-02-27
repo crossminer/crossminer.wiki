@@ -1,6 +1,11 @@
 # INTEGRATION GUIDELIGNES
 
 <table>
+<tr><td>[[CROSSMINER Repository Organisation |CROSSMINER Repository Organisation ]]</td></tr>
+<tr><td>Guideline describing how the CROSSMINER code repository is organised and how to add a new component in this repository</td></tr>
+</table>
+
+<table>
 <tr><td>[[How to name CROSSMINER components ? |CROSSMINER Component Naming]]</td></tr>
 <tr><td>Guideline describing naming constraints for a new crossminer component (component name  / java namespace / maven artefact id and group id...)</td></tr>
 </table>
