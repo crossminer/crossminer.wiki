@@ -83,6 +83,7 @@ JSON dump of the metric provider’s MongoDB collection.</td></tr>
 <tr><td>[[List of analyzed artifact|REST API : List of artifacts]]</td><td>GET</td> <td> /api/artifacts</td></tr>
 <tr><td colspan="3">Retrieve a list of monitored artifacts.</td></tr>
 </table>
+
 ## DevOps Dashboard API
 
 
