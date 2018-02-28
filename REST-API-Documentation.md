@@ -84,6 +84,13 @@ JSON dump of the metric provider’s MongoDB collection.</td></tr>
 <tr><td colspan="3">Retrieve a list of monitored artifacts.</td></tr>
 </table>
 
+<table>
+<tr><td>[[List of analyzed artifact|REST API : List of similar artifacts]]</td><td>GET</td> <td> 
+/api/recommendation/similar/p/{id}/m/{sim_method}/n/{num}
+</td></tr>
+<tr><td colspan="3">This resource is used to retrieve projects that are similar to a given project.</td></tr>
+</table>
+
 ## DevOps Dashboard API
 
 
