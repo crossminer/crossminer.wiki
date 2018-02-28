@@ -80,12 +80,12 @@ JSON dump of the metric provider’s MongoDB collection.</td></tr>
 
 ## Knowledge Base API
 <table>
-<tr><td>[[List of analyzed artifact|REST API : List of artifacts]]</td><td>GET</td> <td> /api/artifacts</td></tr>
+<tr><td>[[List of analyzed artifacts|REST API : List of artifacts]]</td><td>GET</td> <td> /api/artifacts</td></tr>
 <tr><td colspan="3">Retrieve a list of monitored artifacts.</td></tr>
 </table>
 
 <table>
-<tr><td>[[List of analyzed artifact|REST API : List of similar artifacts]]</td><td>GET</td> <td> 
+<tr><td>[[List of similar artifacts|REST API : List of similar artifacts]]</td><td>GET</td> <td> 
 /api/recommendation/similar/p/{id}/m/{sim_method}/n/{num}
 </td></tr>
 <tr><td colspan="3">This resource is used to retrieve projects that are similar to a given project.</td></tr>
