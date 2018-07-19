@@ -1,6 +1,6 @@
 As consequence of our status of project hosted by the eclipse foundation, we have to follow a specific naming schema for all components implemented in context of SCAVA project.
 
-In this section, "component" means big funcional componen of the SCAVA project.
+In this section, "component" means big functional component of the SCAVA project.
 
 Component    | _ComponentId_
 ------------ | -------------
